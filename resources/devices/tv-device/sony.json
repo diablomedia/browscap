@@ -65,6 +65,17 @@
     },
     "standard": true
   },
+  "Sony PS5": {
+    "type": "tv",
+    "properties": {
+      "Device_Name": "Playstation 5",
+      "Device_Code_Name": "PS5",
+      "Device_Maker": "Sony",
+      "Device_Pointing_Method": "mouse",
+      "Device_Brand_Name": "Sony"
+    },
+    "standard": true
+  },
   "Sony Playstation": {
     "type": "tv",
     "properties": {

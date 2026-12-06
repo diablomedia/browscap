@@ -1,0 +1,25 @@
+{
+  "division": "Tizen Browser 6.5",
+  "sortIndex": 954,
+  "lite": false,
+  "standard": true,
+  "userAgents": [
+    {
+      "userAgent": "Tizen Browser 6.5",
+      "browser": "tizen browser",
+      "platform": "Tizen_6_5",
+      "engine": "WebKit",
+      "device": "general Mobile Phone (Touch)",
+      "properties": {
+        "Parent": "DefaultProperties",
+        "Comment": "Tizen Browser 6.5",
+        "Version": "6.5"
+      },
+      "children": [
+        {
+          "match": "Mozilla/5.0 (Linux; Tizen 6.5) AppleWebKit/537.36 (KHTML, like Gecko) Mobile TizenBrowser/6.5"
+        }
+      ]
+    }
+  ]
+}

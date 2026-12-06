@@ -42,6 +42,8 @@ final class DivisionFactory
             (bool) $divisionData['standard'],
             $versions,
             mb_substr($filename, (int) mb_strpos($filename, 'resources/')),
+            $divisionData['platformVersions'] ?? [],
+            $divisionData['deviceVersions'] ?? [],
         );
     }
 }

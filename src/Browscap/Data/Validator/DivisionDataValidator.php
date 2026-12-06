@@ -14,6 +14,8 @@ use function array_key_exists;
 use function count;
 use function in_array;
 use function is_array;
+use function is_int;
+use function is_string;
 use function mb_stripos;
 use function mb_strpos;
 use function preg_match;
@@ -66,6 +68,22 @@ class DivisionDataValidator implements ValidatorInterface
             $versions = $divisionData['versions'];
         } else {
             $versions = ['0.0'];
+        }
+
+        foreach (['platformVersions', 'deviceVersions'] as $field) {
+            if (! isset($divisionData[$field])) {
+                continue;
+            }
+
+            if (! is_array($divisionData[$field]) || $divisionData[$field] === []) {
+                throw new LogicException($field . ' must be a non-empty array in ' . $filename);
+            }
+
+            foreach ($divisionData[$field] as $version) {
+                if ((! is_string($version) && ! is_int($version)) || ! preg_match('/^[A-Za-z0-9]+(?:\.[A-Za-z0-9]+)*$/', (string) $version)) {
+                    throw new LogicException('Invalid ' . $field . ' entry in ' . $filename);
+                }
+            }
         }
 
         foreach ($divisionData['userAgents'] as $index => $useragentData) {

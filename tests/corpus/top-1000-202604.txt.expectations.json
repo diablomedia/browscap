@@ -1,0 +1,136 @@
+{
+  "27": {
+    "Browser": "Mobile Safari UIWebView",
+    "Version": "26.3",
+    "Platform": "iOS",
+    "Platform_Version": "26.3"
+  },
+  "59": {
+    "Browser": "Chrome",
+    "Platform": "ChromeOS",
+    "Platform_Version": "unknown"
+  },
+  "141": {
+    "Browser": "Instabridge",
+    "Version": "22",
+    "Platform": "Android"
+  },
+  "178": {
+    "Browser": "Bing Search App",
+    "Version": "33.1",
+    "Platform": "iOS"
+  },
+  "265": {
+    "Browser": "Opera Mobile",
+    "Version": "96.0"
+  },
+  "400": {
+    "Browser": "Facebook App",
+    "Version": "0.0",
+    "Device_Name": "iPhone 13 Mini"
+  },
+  "420": {
+    "Device_Name": "iPhone 13",
+    "Device_Brand_Name": "Apple"
+  },
+  "421": {
+    "Browser": "Chrome",
+    "Device_Name": "X200 Pro",
+    "Device_Brand_Name": "vivo",
+    "Platform_Version": "15.0"
+  },
+  "429": {
+    "Device_Name": "iPhone 13",
+    "Device_Brand_Name": "Apple"
+  },
+  "450": {
+    "Device_Name": "iPhone 14",
+    "Device_Brand_Name": "Apple"
+  },
+  "465": {
+    "Device_Name": "iPhone 12 Pro Max",
+    "Device_Brand_Name": "Apple"
+  },
+  "485": {
+    "Browser": "Chrome",
+    "Version": "147.0",
+    "Platform": "MacOSX"
+  },
+  "520": {
+    "Browser": "Bing Search App",
+    "Version": "33.1"
+  },
+  "583": {
+    "Device_Name": "iPhone 17 Pro Max",
+    "Device_Brand_Name": "Apple"
+  },
+  "607": {
+    "Browser": "Bing Search App",
+    "Version": "33.1"
+  },
+  "626": {
+    "Browser": "Facebook App",
+    "Platform": "Darwin",
+    "Platform_Version": "unknown"
+  },
+  "661": {
+    "Browser": "Ecosia",
+    "Version": "11.7"
+  },
+  "691": {
+    "Device_Name": "iPhone 16 Pro Max",
+    "Device_Brand_Name": "Apple"
+  },
+  "696": {
+    "Browser": "Default Browser"
+  },
+  "725": {
+    "Device_Name": "iPhone XR",
+    "Device_Brand_Name": "Apple"
+  },
+  "745": {
+    "Browser": "CCleaner",
+    "Version": "139.0",
+    "Platform": "Win10"
+  },
+  "758": {
+    "Device_Name": "iPhone XS Max",
+    "Device_Brand_Name": "Apple"
+  },
+  "791": {
+    "Browser": "Pinterest App",
+    "Version": "0.0"
+  },
+  "797": {
+    "Browser": "Mobile Safari UIWebView",
+    "Version": "26.3",
+    "Platform_Version": "18.7"
+  },
+  "800": {
+    "Browser": "Chrome",
+    "Version": "146.0",
+    "Platform": "MacOSX"
+  },
+  "840": {
+    "Browser": "Google App",
+    "Version": "15.10",
+    "Device_Name": "Nexus 5"
+  },
+  "940": {
+    "Device_Name": "iPhone SE (3rd generation)",
+    "Device_Brand_Name": "Apple"
+  },
+  "982": {
+    "Browser": "Safari",
+    "Platform": "iOS",
+    "Platform_Version": "unknown"
+  },
+  "994": {
+    "Browser": "Google App",
+    "Version": "304.0"
+  },
+  "999": {
+    "Device_Name": "iPhone 15",
+    "Device_Brand_Name": "Apple"
+  }
+}

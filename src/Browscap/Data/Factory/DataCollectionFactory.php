@@ -7,12 +7,14 @@ namespace Browscap\Data\Factory;
 use Assert\Assertion;
 use Assert\AssertionFailedException;
 use Browscap\Data\Browser;
+use Browscap\Data\BrowserVersionSets;
 use Browscap\Data\DataCollection;
 use Browscap\Data\Device;
 use Browscap\Data\Division;
 use Browscap\Data\DuplicateDataException;
 use Browscap\Data\Engine;
 use Browscap\Data\Platform;
+use Browscap\Data\PlatformVersionSets;
 use Browscap\Data\Validator\DivisionDataValidator;
 use JsonException;
 use LogicException;
@@ -25,9 +27,11 @@ use UnexpectedValueException;
 
 use function array_keys;
 use function assert;
+use function dirname;
 use function file_exists;
 use function file_get_contents;
 use function is_array;
+use function is_int;
 use function is_string;
 use function json_decode;
 
@@ -42,6 +46,8 @@ use const JSON_THROW_ON_ERROR;
  */
 class DataCollectionFactory
 {
+    private BrowserVersionSets|null $versionSets          = null;
+    private PlatformVersionSets|null $platformVersionSets = null;
     private DataCollection $collection;
 
     private DivisionFactory $divisionFactory;
@@ -73,7 +79,9 @@ class DataCollectionFactory
      */
     public function createDataCollection(string $resourceFolder): DataCollection
     {
-        $iterator = static function (string $directory, LoggerInterface $logger, callable $function): void {
+        $this->versionSets         = file_exists($resourceFolder . '/version-sets.json') ? new BrowserVersionSets($resourceFolder . '/version-sets.json') : null;
+        $this->platformVersionSets = new PlatformVersionSets($resourceFolder . '/platform-version-sets.json');
+        $iterator                  = static function (string $directory, LoggerInterface $logger, callable $function): void {
             if (! file_exists($directory)) {
                 throw new RuntimeException('Directory "' . $directory . '" does not exist.');
             }
@@ -271,11 +279,70 @@ class DataCollectionFactory
      * @throws AssertionFailedException
      * @throws RuntimeException If the file does not exist or has invalid JSON.
      * @throws LogicException
+     * @throws JsonException
      */
     public function addSourceFile(string $filename): void
     {
         /** @phpstan-var DivisionData $divisionData */
         $divisionData = $this->loadFile($filename);
+
+        if (! isset($divisionData['platformVersionSet']) && (isset($divisionData['platformVersionsMin']) || isset($divisionData['platformVersionsMax']))) {
+            throw new LogicException('Platform version bounds require platformVersionSet in ' . $filename);
+        }
+
+        if (isset($divisionData['platformVersionSet'])) {
+            if (! is_string($divisionData['platformVersionSet'])) {
+                throw new LogicException('platformVersionSet must be a string in ' . $filename);
+            }
+
+            if (isset($divisionData['platformVersions'])) {
+                throw new LogicException('Use either platformVersions or platformVersionSet in ' . $filename);
+            }
+
+            if ($this->platformVersionSets === null) {
+                $directory = dirname($filename);
+                while ($directory !== dirname($directory) && ! file_exists($directory . '/platform-version-sets.json')) {
+                    $directory = dirname($directory);
+                }
+
+                $this->platformVersionSets = new PlatformVersionSets($directory . '/platform-version-sets.json');
+            }
+
+            $min = $divisionData['platformVersionsMin'] ?? null;
+            $max = $divisionData['platformVersionsMax'] ?? null;
+            if (($min !== null && ! is_int($min)) || ($max !== null && ! is_int($max))) {
+                throw new LogicException('Invalid platform version bounds in ' . $filename);
+            }
+
+            $divisionData['platformVersions'] = $this->platformVersionSets->getVersions($divisionData['platformVersionSet'], $min, $max);
+        }
+
+        if (isset($divisionData['versionSet'])) {
+            if (! is_string($divisionData['versionSet'])) {
+                throw new LogicException('versionSet must be a string in ' . $filename);
+            }
+
+            if (isset($divisionData['versions'])) {
+                throw new LogicException('Use either versions or versionSet in ' . $filename);
+            }
+
+            if ($this->versionSets === null) {
+                $directory = dirname($filename);
+                while ($directory !== dirname($directory) && ! file_exists($directory . '/version-sets.json')) {
+                    $directory = dirname($directory);
+                }
+
+                $this->versionSets = new BrowserVersionSets($directory . '/version-sets.json');
+            }
+
+            $min = $divisionData['versionsMin'] ?? null;
+            $max = $divisionData['versionsMax'] ?? null;
+            if (($min !== null && ! is_int($min)) || ($max !== null && ! is_int($max))) {
+                throw new LogicException('Invalid version bounds in ' . $filename);
+            }
+
+            $divisionData['versions'] = $this->versionSets->getVersions($divisionData['versionSet'], $min, $max);
+        }
 
         $this->allDivisions = $this->divisionDataValidator->validate($divisionData, $filename, $this->allDivisions, false);
 

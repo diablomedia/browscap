@@ -1,0 +1,101 @@
+{
+  "BLU B160V": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "View 5",
+      "Device_Code_Name": "B160V",
+      "Device_Maker": "BLU",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "BLU"
+    },
+    "standard": true
+  },
+  "T-Mobile REVVL 7 5G": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "REVVL 7 5G",
+      "Device_Code_Name": "TMRV075G",
+      "Device_Maker": "Wingtech",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "T-Mobile"
+    },
+    "standard": true
+  },
+  "Samsung SM-A166U1": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy A16 5G",
+      "Device_Code_Name": "SM-A166U1",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "OnePlus CPH2515": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Nord N30 5G",
+      "Device_Code_Name": "CPH2515",
+      "Device_Maker": "OnePlus",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "OnePlus"
+    },
+    "standard": true
+  },
+  "Motorola Edge 70 Fusion": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Edge 70 Fusion",
+      "Device_Code_Name": "motorola edge 70 fusion",
+      "Device_Maker": "Motorola",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Motorola"
+    },
+    "standard": true
+  },
+  "Samsung SM-A037U": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy A03s",
+      "Device_Code_Name": "SM-A037U",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "TCL T435D": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Flip 3",
+      "Device_Code_Name": "T435D",
+      "Device_Maker": "TCL Communication Ltd.",
+      "Device_Pointing_Method": "keypad",
+      "Device_Brand_Name": "TCL"
+    },
+    "standard": true
+  },
+  "BLU B300V": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Flex",
+      "Device_Code_Name": "B300V",
+      "Device_Maker": "BLU",
+      "Device_Pointing_Method": "keypad",
+      "Device_Brand_Name": "BLU"
+    },
+    "standard": true
+  },
+  "AT&T U1030AA": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Cingular Flex 2",
+      "Device_Code_Name": "ATT_U1030AA",
+      "Device_Maker": "AT&T",
+      "Device_Pointing_Method": "keypad",
+      "Device_Brand_Name": "AT&T"
+    },
+    "standard": true
+  }
+}

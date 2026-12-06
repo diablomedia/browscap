@@ -22085,7 +22085,7 @@ return [
             'isAnonymized' => false,
             'isModified' => false,
             'CssVersion' => '3',
-            'Device_Name' => 'Tribute 5 (MetroPCS)',
+            'Device_Name' => 'K7 (MetroPCS)',
             'Device_Maker' => 'LG',
             'Device_Type' => 'Mobile Phone',
             'Device_Pointing_Method' => 'touchscreen',

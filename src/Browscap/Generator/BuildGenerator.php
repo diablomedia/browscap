@@ -6,6 +6,7 @@ namespace Browscap\Generator;
 
 use Assert\AssertionFailedException;
 use Browscap\Data\Factory\DataCollectionFactory;
+use Browscap\Writer\CompactIniWriter;
 use Browscap\Writer\WriterCollection;
 use DateTimeImmutable;
 use Exception;
@@ -20,6 +21,8 @@ use function realpath;
 
 final class BuildGenerator implements GeneratorInterface
 {
+    /** @var CompactIniWriter[] */
+    private array $compactWriters = [];
     private string $resourceFolder;
 
     private string $buildFolder;
@@ -57,6 +60,7 @@ final class BuildGenerator implements GeneratorInterface
             $this->writerCollection,
             $this->dataCollectionFactory,
             $this->collectPatternIds,
+            $this->compactWriters,
         );
 
         if (! $createZipFile) {
@@ -71,10 +75,13 @@ final class BuildGenerator implements GeneratorInterface
         $files = [
             'full_asp_browscap.ini',
             'full_php_browscap.ini',
+            'compact_full_php_browscap.ini',
             'browscap.ini',
             'php_browscap.ini',
+            'compact_php_browscap.ini',
             'lite_asp_browscap.ini',
             'lite_php_browscap.ini',
+            'compact_lite_php_browscap.ini',
             'browscap.xml',
             'browscap.csv',
             'browscap.json',
@@ -103,6 +110,12 @@ final class BuildGenerator implements GeneratorInterface
     public function setCollectPatternIds(bool $value): void
     {
         $this->collectPatternIds = $value;
+    }
+
+    /** @param CompactIniWriter[] $writers */
+    public function setCompactWriters(array $writers): void
+    {
+        $this->compactWriters = $writers;
     }
 
     /** @throws InvalidArgumentException */

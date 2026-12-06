@@ -7,7 +7,13 @@ namespace Browscap\Command;
 use Assert\AssertionFailedException;
 use Browscap\Command\Helper\LoggerHelper;
 use Browscap\Data\Factory\DataCollectionFactory;
+use Browscap\Data\PropertyHolder;
+use Browscap\Filter\FullFilter;
+use Browscap\Filter\LiteFilter;
+use Browscap\Filter\StandardFilter;
+use Browscap\Formatter\PhpFormatter;
 use Browscap\Generator\BuildGenerator;
+use Browscap\Writer\CompactIniWriter;
 use Browscap\Writer\Factory\FullCollectionFactory;
 use DateTimeImmutable;
 use DateTimeZone;
@@ -90,6 +96,24 @@ class BuildCommand extends Command
             $writerCollection,
             $dataCollectionFactory,
         );
+
+        $compactWriters = [];
+        $propertyHolder = new PropertyHolder();
+        $formatter      = new PhpFormatter($propertyHolder);
+        foreach (
+            [
+                'compact_full_php_browscap.ini' => new FullFilter($propertyHolder),
+                'compact_php_browscap.ini' => new StandardFilter($propertyHolder),
+                'compact_lite_php_browscap.ini' => new LiteFilter($propertyHolder),
+            ] as $file => $filter
+        ) {
+            $writer = new CompactIniWriter($buildFolder . '/' . $file, $logger);
+            $writer->setFormatter($formatter);
+            $writer->setFilter($filter);
+            $compactWriters[] = $writer;
+        }
+
+        $buildGenerator->setCompactWriters($compactWriters);
 
         if ($input->getOption('coverage') !== false) {
             $buildGenerator->setCollectPatternIds(true);

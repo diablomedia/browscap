@@ -1,0 +1,3680 @@
+[
+  {
+    "match": "SM-G960F*",
+    "device": "Samsung SM-G960F",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_8_0",
+      "Android_9_0",
+      "Android_10_0"
+    ],
+    "extractFrom": [
+      "*"
+    ]
+  },
+  {
+    "match": "SM-A202*",
+    "device": "Samsung SM-A202",
+    "platform": "Android",
+    "platforms": [
+      "Android_11_0"
+    ],
+    "extractFrom": [
+      "*"
+    ]
+  },
+  {
+    "match": "SGH-I337",
+    "device": "Samsung SGH-I337",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_4_2",
+      "Android_4_3",
+      "Android_4_4",
+      "Android_5_0"
+    ],
+    "extractFrom": [
+      "resources/user-agents/browsers/chrome/"
+    ]
+  },
+  {
+    "match": "SM-N900A",
+    "device": "Samsung SM-N900A",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_4_3",
+      "Android_4_4",
+      "Android_5_0"
+    ],
+    "extractFrom": [
+      "resources/user-agents/browsers/chrome/"
+    ]
+  },
+  {
+    "match": "Redmi Note 4",
+    "device": "Xiaomi Redmi Note 4",
+    "prefixes": [
+      "Xiaomi"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0",
+      "Android_7_0",
+      "Android_7_1",
+      "Android_8_1"
+    ],
+    "extractFrom": [
+      "resources/user-agents/browsers/chrome/"
+    ]
+  },
+  {
+    "match": "SM-A500FU*",
+    "device": "Samsung SM-A500FU",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_4_4",
+      "Android_5_0",
+      "Android_6_0"
+    ],
+    "extractFrom": [
+      "resources/user-agents/browsers/chrome/"
+    ]
+  },
+  {
+    "match": "SM-A500F",
+    "device": "Samsung SM-A500F",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_4_4",
+      "Android_5_0",
+      "Android_6_0"
+    ],
+    "extractFrom": [
+      "resources/user-agents/browsers/chrome/"
+    ]
+  },
+  {
+    "match": "SM-A500H",
+    "device": "Samsung SM-A500H",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_4_4",
+      "Android_5_0",
+      "Android_6_0"
+    ],
+    "extractFrom": [
+      "resources/user-agents/browsers/chrome/"
+    ]
+  },
+  {
+    "match": "GT-I9100",
+    "device": "Samsung GT-I9100",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_2_3",
+      "Android_4_0",
+      "Android_4_1",
+      "Android_4_2",
+      "Android_4_3",
+      "Android_4_4",
+      "Android_5_0",
+      "Android_5_1"
+    ],
+    "extractFrom": [
+      "resources/user-agents/browsers/chrome/"
+    ]
+  },
+  {
+    "match": "GT-I9300",
+    "device": "Samsung GT-I9300",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_4_0",
+      "Android_4_1",
+      "Android_4_2",
+      "Android_4_3",
+      "Android_4_4"
+    ],
+    "extractFrom": [
+      "resources/user-agents/browsers/chrome/"
+    ]
+  },
+  {
+    "match": "SM-G960N*",
+    "device": "Samsung SM-G960N",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_8_0",
+      "Android_9_0",
+      "Android_10_0"
+    ],
+    "extractFrom": [
+      "resources/user-agents/browsers/chrome/"
+    ]
+  },
+  {
+    "match": "SM-G935F",
+    "device": "Samsung SM-G935F",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0",
+      "Android_7_0",
+      "Android_8_0",
+      "Android_9_0",
+      "Android_10_0"
+    ],
+    "extractFrom": [
+      "resources/user-agents/browsers/chrome/"
+    ]
+  },
+  {
+    "match": "SM-G965F*",
+    "device": "Samsung SM-G965F",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_8_0",
+      "Android_9_0",
+      "Android_10_0"
+    ],
+    "extractFrom": [
+      "resources/user-agents/browsers/chrome/"
+    ]
+  },
+  {
+    "match": "SM-T705*",
+    "device": "Samsung SM-T705",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_4_4",
+      "Android_5_0",
+      "Android_5_1",
+      "Android_6_0"
+    ],
+    "extractFrom": [
+      "resources/user-agents/browsers/chrome/"
+    ]
+  },
+  {
+    "match": "SM-A510F",
+    "device": "Samsung SM-A510F",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_5_1",
+      "Android_6_0",
+      "Android_7_0"
+    ],
+    "extractFrom": [
+      "resources/user-agents/browsers/chrome/"
+    ]
+  },
+  {
+    "match": "TA-1021",
+    "device": "Nokia TA-1021",
+    "platform": "Android",
+    "platforms": [
+      "Android_7_1",
+      "Android_8_0",
+      "Android_8_1",
+      "Android_9_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "GT-I9500",
+    "device": "Samsung GT-I9500",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_4_0",
+      "Android_4_1",
+      "Android_4_2",
+      "Android_4_3",
+      "Android_4_4",
+      "Android_5_0"
+    ],
+    "extractFrom": [
+      "resources/user-agents/browsers/chrome/"
+    ]
+  },
+  {
+    "match": "NEM-L51",
+    "device": "Huawei NEM-L51",
+    "prefixes": [
+      "HUAWEI"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0",
+      "Android_7_0"
+    ],
+    "extractFrom": [
+      "resources/user-agents/browsers/chrome/"
+    ]
+  },
+  {
+    "match": "SM-A310F",
+    "device": "Samsung SM-A310F",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_5_1",
+      "Android_6_0"
+    ],
+    "extractFrom": [
+      "resources/user-agents/browsers/chrome/"
+    ]
+  },
+  {
+    "match": "SM-A710F",
+    "device": "Samsung SM-A710F",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_5_1",
+      "Android_6_0",
+      "Android_7_0"
+    ],
+    "extractFrom": [
+      "resources/user-agents/browsers/chrome/"
+    ]
+  },
+  {
+    "match": "SM-A5000",
+    "device": "Samsung SM-A5000",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_4_4",
+      "Android_5_0",
+      "Android_6_0"
+    ],
+    "extractFrom": [
+      "resources/user-agents/browsers/chrome/"
+    ]
+  },
+  {
+    "match": "SM-A500G",
+    "device": "Samsung SM-A500G",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_4_4",
+      "Android_5_0",
+      "Android_6_0"
+    ],
+    "extractFrom": [
+      "resources/user-agents/browsers/chrome/"
+    ]
+  },
+  {
+    "match": "Lenovo A319",
+    "device": "Lenovo A319",
+    "platform": "Android",
+    "platforms": [
+      "Android_4_4"
+    ],
+    "extractFrom": [
+      "resources/user-agents/browsers/chrome/"
+    ]
+  },
+  {
+    "match": "Lenovo A536",
+    "device": "Lenovo A536",
+    "platform": "Android",
+    "platforms": [
+      "Android_4_4"
+    ],
+    "extractFrom": [
+      "resources/user-agents/browsers/chrome/"
+    ]
+  },
+  {
+    "match": "SM-G800A",
+    "device": "Samsung SM-G800A",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_4_4",
+      "Android_5_0",
+      "Android_5_1",
+      "Android_6_0"
+    ],
+    "extractFrom": [
+      "resources/user-agents/browsers/chrome/"
+    ]
+  },
+  {
+    "match": "GT-I9505",
+    "device": "Samsung GT-I9505",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_4_0",
+      "Android_4_1",
+      "Android_4_2",
+      "Android_4_3",
+      "Android_4_4",
+      "Android_5_0"
+    ],
+    "extractFrom": [
+      "resources/user-agents/browsers/chrome/"
+    ]
+  },
+  {
+    "match": "Lenovo A6000",
+    "device": "Lenovo A6000",
+    "platform": "Android",
+    "platforms": [
+      "Android_4_4",
+      "Android_5_0"
+    ],
+    "extractFrom": [
+      "resources/user-agents/browsers/chrome/"
+    ]
+  },
+  {
+    "match": "SM-A500L",
+    "device": "Samsung SM-A500L",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_4_4",
+      "Android_5_0",
+      "Android_6_0"
+    ],
+    "extractFrom": [
+      "resources/user-agents/browsers/chrome/"
+    ]
+  },
+  {
+    "match": "Lenovo A328",
+    "device": "Lenovo A328",
+    "platform": "Android",
+    "platforms": [
+      "Android_4_2",
+      "Android_4_3",
+      "Android_4_4"
+    ],
+    "extractFrom": [
+      "resources/user-agents/browsers/chrome/"
+    ]
+  },
+  {
+    "match": "Nexus 9*",
+    "device": "HTC Nexus 9",
+    "platform": "Android",
+    "platforms": [
+      "Android_5_0",
+      "Android_5_1",
+      "Android_6_0",
+      "Android_7_0",
+      "Android_7_1"
+    ],
+    "extractFrom": [
+      "resources/user-agents/browsers/chrome/"
+    ],
+    "prefixes": [
+      "Google"
+    ]
+  },
+  {
+    "match": "SCH-I545",
+    "device": "Samsung SCH-I545",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_4_2",
+      "Android_4_3",
+      "Android_4_4",
+      "Android_5_0"
+    ],
+    "extractFrom": [
+      "resources/user-agents/browsers/chrome/"
+    ]
+  },
+  {
+    "match": "SM-A500M",
+    "device": "Samsung SM-A500M",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_4_4",
+      "Android_5_0",
+      "Android_6_0"
+    ],
+    "extractFrom": [
+      "resources/user-agents/browsers/chrome/"
+    ]
+  },
+  {
+    "match": "SM-G950F",
+    "device": "Samsung SM-G950F",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_7_0",
+      "Android_8_0",
+      "Android_9_0",
+      "Android_10_0"
+    ],
+    "extractFrom": [
+      "resources/user-agents/browsers/chrome/"
+    ]
+  },
+  {
+    "match": "SM-J510FN",
+    "device": "Samsung SM-J510FN",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_5_0",
+      "Android_5_1",
+      "Android_6_0",
+      "Android_7_0",
+      "Android_7_1"
+    ],
+    "extractFrom": [
+      "resources/user-agents/browsers/chrome/"
+    ]
+  },
+  {
+    "match": "A1-810",
+    "device": "Acer A1-810",
+    "platform": "Android",
+    "platforms": [
+      "Android_4_2",
+      "Android_4_3",
+      "Android_4_4"
+    ],
+    "extractFrom": [
+      "resources/user-agents/browsers/chrome/"
+    ]
+  },
+  {
+    "match": "GT-I9100G",
+    "device": "Samsung GT-I9100G",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_2_3",
+      "Android_4_0",
+      "Android_4_1",
+      "Android_4_2",
+      "Android_4_3"
+    ],
+    "extractFrom": [
+      "resources/user-agents/browsers/chrome/"
+    ]
+  },
+  {
+    "match": "GT-N8000",
+    "device": "Samsung GT-N8000",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_2_3",
+      "Android_4_0",
+      "Android_4_1",
+      "Android_4_2",
+      "Android_4_3",
+      "Android_4_4",
+      "Android_6_0",
+      "Android_7_1"
+    ],
+    "extractFrom": [
+      "resources/user-agents/browsers/chrome/"
+    ]
+  },
+  {
+    "match": "Lenovo A7000-a",
+    "device": "Lenovo A7000-A",
+    "platform": "Android",
+    "platforms": [
+      "Android_5_0"
+    ],
+    "extractFrom": [
+      "resources/user-agents/browsers/chrome/"
+    ]
+  },
+  {
+    "match": "SM-T211*",
+    "device": "Samsung SM-T211",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_4_1",
+      "Android_4_4"
+    ],
+    "extractFrom": [
+      "resources/user-agents/browsers/chrome/"
+    ]
+  },
+  {
+    "match": "ALE-L21",
+    "device": "Huawei ALE-L21",
+    "prefixes": [
+      "HUAWEI"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_5_0",
+      "Android_5_1",
+      "Android_6_0"
+    ],
+    "extractFrom": [
+      "resources/user-agents/browsers/chrome/"
+    ]
+  },
+  {
+    "match": "GT-N7100",
+    "device": "Samsung GT-N7100",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_2_3",
+      "Android_4_0",
+      "Android_4_1",
+      "Android_4_2",
+      "Android_4_3",
+      "Android_4_4"
+    ],
+    "extractFrom": [
+      "resources/user-agents/browsers/chrome/"
+    ]
+  },
+  {
+    "match": "Moto Edge 50 Ultra",
+    "device": "Motorola Moto Edge 50 Ultra",
+    "platform": "Android",
+    "platforms": [
+      "Android_14_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "Pixel 2",
+    "device": "Google Pixel 2",
+    "platform": "Android",
+    "platforms": [
+      "Android_15_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "Pixel 6",
+    "device": "Google Pixel 6",
+    "platform": "Android",
+    "platforms": [
+      "Android_13_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "Pixel 8a",
+    "device": "Google Pixel 8a",
+    "platform": "Android",
+    "platforms": [
+      "Android_14_0",
+      "Android_15_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "Pixel 9 Pro",
+    "device": "Google Pixel 9 Pro",
+    "platform": "Android",
+    "platforms": [
+      "Android_15_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-A125U",
+    "device": "Samsung SM-A125U",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_12_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-A146U",
+    "device": "Samsung SM-A146U",
+    "platform": "Android",
+    "platforms": [
+      "Android_15_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-A156U",
+    "device": "Samsung SM-A156U",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0",
+      "Android_17_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-A166U",
+    "device": "Samsung SM-A166U",
+    "platform": "Android",
+    "platforms": [
+      "Android_15_0",
+      "Android_16_0",
+      "Android_17_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-A176U",
+    "device": "Samsung SM-A176U",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0",
+      "Android_17_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-A326U",
+    "device": "Samsung SM-A326U",
+    "platform": "Android",
+    "platforms": [
+      "Android_13_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-A356U",
+    "device": "Samsung SM-A356U",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-A366U",
+    "device": "Samsung SM-A366U",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0",
+      "Android_17_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-A546U",
+    "device": "Samsung SM-A546U",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-F946B",
+    "device": "Samsung SM-F946B",
+    "platform": "Android",
+    "platforms": [
+      "Android_14_0",
+      "Android_15_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G981B",
+    "device": "Samsung SM-G981B",
+    "platform": "Android",
+    "platforms": [
+      "Android_13_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G991B",
+    "device": "Samsung SM-G991B",
+    "platform": "Android",
+    "platforms": [
+      "Android_12_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G991U",
+    "device": "Samsung SM-G991U",
+    "platform": "Android",
+    "platforms": [
+      "Android_15_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-S146VL",
+    "device": "Samsung SM-S146VL",
+    "platform": "Android",
+    "platforms": [
+      "Android_15_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-S156V",
+    "device": "Samsung SM-S156V",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-S166V",
+    "device": "Samsung SM-S166V",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-S176V",
+    "device": "Samsung SM-S176V",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-S266V",
+    "device": "Samsung SM-S266V",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-S711U",
+    "device": "Samsung SM-S711U",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-S721U",
+    "device": "Samsung SM-S721U",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0",
+      "Android_17_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-S731U",
+    "device": "Samsung SM-S731U",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0",
+      "Android_17_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-S901U",
+    "device": "Samsung SM-S901U",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-S906U",
+    "device": "Samsung SM-S906U",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-S908U",
+    "device": "Samsung SM-S908U",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-S911U",
+    "device": "Samsung SM-S911U",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0",
+      "Android_17_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-S916U",
+    "device": "Samsung SM-S916U",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0",
+      "Android_17_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-S918U",
+    "device": "Samsung SM-S918U",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0",
+      "Android_17_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-S921U",
+    "device": "Samsung SM-S921U",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0",
+      "Android_17_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-S926U",
+    "device": "Samsung SM-S926U",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0",
+      "Android_17_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-S928U",
+    "device": "Samsung SM-S928U",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0",
+      "Android_17_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-S931B",
+    "device": "Samsung SM-S931B",
+    "platform": "Android",
+    "platforms": [
+      "Android_14_0",
+      "Android_15_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-S931U",
+    "device": "Samsung SM-S931U",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0",
+      "Android_17_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-S936U",
+    "device": "Samsung SM-S936U",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0",
+      "Android_17_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-S938U",
+    "device": "Samsung SM-S938U",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0",
+      "Android_17_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-S942U",
+    "device": "Samsung SM-S942U",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0",
+      "Android_17_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-S946B",
+    "device": "Samsung SM-S946B",
+    "platform": "Android",
+    "platforms": [
+      "Android_15_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-S947U",
+    "device": "Samsung SM-S947U",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0",
+      "Android_17_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-S948U",
+    "device": "Samsung SM-S948U",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0",
+      "Android_17_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "moto g - 2025",
+    "device": "Motorola moto g - 2025",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "moto g - 2026",
+    "device": "Motorola moto g - 2026",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "moto g 5G - 2024",
+    "device": "Motorola moto g 5G - 2024",
+    "platform": "Android",
+    "platforms": [
+      "Android_15_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "moto g play - 2024",
+    "device": "Motorola moto g play - 2024",
+    "platform": "Android",
+    "platforms": [
+      "Android_14_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "moto g play - 2026",
+    "device": "Motorola moto g play - 2026",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "moto g power - 2025",
+    "device": "Motorola moto g power - 2025",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "moto g pure",
+    "device": "Motorola moto g pure",
+    "platform": "Android",
+    "platforms": [
+      "Android_12_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "moto g stylus 5G - 2024",
+    "device": "Motorola moto g stylus 5G - 2024",
+    "platform": "Android",
+    "platforms": [
+      "Android_15_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "KFTUWI",
+    "device": "Amazon KFTUWI",
+    "platform": "Android",
+    "platforms": [
+      "Android_11_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "KFTRWI",
+    "device": "Amazon KFTRWI",
+    "platform": "Android",
+    "platforms": [
+      "Android_9_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "KFONWI",
+    "device": "Amazon KFONWI",
+    "platform": "Android",
+    "platforms": [
+      "Android_9_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "KFMAWI",
+    "device": "Amazon KFMAWI",
+    "platform": "Android",
+    "platforms": [
+      "Android_9_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "Nexus 5",
+    "device": "LG Nexus 5",
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "A67L",
+    "device": "FOXX A67L",
+    "platform": "Android",
+    "platforms": [
+      "Android_14_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "B1660V",
+    "device": "BLU B1660V",
+    "platform": "Android",
+    "platforms": [
+      "Android_15_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "TMRV085G",
+    "device": "T-Mobile REVVL 8",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "T513W",
+    "device": "TCL K32 5G",
+    "platform": "Android",
+    "platforms": [
+      "Android_15_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SN333C",
+    "device": "Coosea SN333C",
+    "platform": "Android",
+    "platforms": [
+      "Android_15_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "9185W",
+    "device": "TCL 9185W",
+    "platform": "Android",
+    "platforms": [
+      "Android_15_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-P610",
+    "device": "Samsung SM-P610",
+    "platform": "Android",
+    "platforms": [
+      "Android_13_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-A136U",
+    "device": "Samsung SM-A136U",
+    "platform": "Android",
+    "platforms": [
+      "Android_13_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "5017B",
+    "device": "Alcatel 5017B",
+    "platform": "Android",
+    "platforms": [
+      "Android_5_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "5054N",
+    "device": "Alcatel 5054N",
+    "platform": "Android",
+    "platforms": [
+      "Android_5_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "5056N",
+    "device": "Alcatel 5056N",
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "6045O",
+    "device": "Alcatel 6045O",
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "A571VL",
+    "device": "Alcatel A571VL",
+    "platform": "Android",
+    "platforms": [
+      "Android_5_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "0PCV1",
+    "device": "HTC Desire 510",
+    "platform": "Android",
+    "platforms": [
+      "Android_4_4"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "Y538",
+    "device": "Huawei Y538",
+    "platform": "Android",
+    "platforms": [
+      "Android_5_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "C6730",
+    "device": "Kyocera C6730",
+    "platform": "Android",
+    "platforms": [
+      "Android_4_4"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "C6740N",
+    "device": "Kyocera C6740N",
+    "platform": "Android",
+    "platforms": [
+      "Android_5_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "C6743",
+    "device": "Kyocera C6743",
+    "platform": "Android",
+    "platforms": [
+      "Android_5_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "VS425PP",
+    "device": "LG VS425PP",
+    "platform": "Android",
+    "platforms": [
+      "Android_5_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "VS880PP",
+    "device": "LG VS880PP",
+    "platform": "Android",
+    "platforms": [
+      "Android_5_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "VS986",
+    "device": "LG VS986",
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "VS990",
+    "device": "LG VS990",
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "Moto G Play",
+    "device": "Motorola Moto G Play",
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "XT1080",
+    "device": "Motorola XT1080",
+    "platform": "Android",
+    "platforms": [
+      "Android_4_4"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "XT1254",
+    "device": "Motorola XT1254",
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "XT1565",
+    "device": "Motorola XT1565",
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0",
+      "Android_7_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "XT1585",
+    "device": "Motorola XT1585",
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0",
+      "Android_7_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "XT1635-01",
+    "device": "Motorola XT1635-01",
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0",
+      "Android_7_0",
+      "Android_7_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "XT1650",
+    "device": "Motorola XT1650",
+    "platform": "Android",
+    "platforms": [
+      "Android_7_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "QTAQZ3",
+    "device": "Quanta QTAQZ3",
+    "platform": "Android",
+    "platforms": [
+      "Android_4_4",
+      "Android_5_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SCH-S968C",
+    "device": "Samsung SCH-S968C",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_4_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G360P",
+    "device": "Samsung SM-G360P",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_4_4"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G360T",
+    "device": "Samsung SM-G360T",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_5_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G360T1",
+    "device": "Samsung SM-G360T1",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_5_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G360V",
+    "device": "Samsung SM-G360V",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_5_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G386T",
+    "device": "Samsung SM-G386T",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_4_4"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G530A",
+    "device": "Samsung SM-G530A",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_5_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G530AZ",
+    "device": "Samsung SM-G530AZ",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_4_4",
+      "Android_5_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G530T",
+    "device": "Samsung SM-G530T",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_5_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G530T1",
+    "device": "Samsung SM-G530T1",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_5_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G550T",
+    "device": "Samsung SM-G550T",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G550T1",
+    "device": "Samsung SM-G550T1",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G870A",
+    "device": "Samsung SM-G870A",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_5_0",
+      "Android_6_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G890A",
+    "device": "Samsung SM-G890A",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0",
+      "Android_7_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G891A",
+    "device": "Samsung SM-G891A",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0",
+      "Android_7_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G900A",
+    "device": "Samsung SM-G900A",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_5_0",
+      "Android_5_1",
+      "Android_6_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G900P",
+    "device": "Samsung SM-G900P",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_5_0",
+      "Android_6_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G900T",
+    "device": "Samsung SM-G900T",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_5_0",
+      "Android_6_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G900V",
+    "device": "Samsung SM-G900V",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_5_0",
+      "Android_6_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G920A",
+    "device": "Samsung SM-G920A",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_5_0",
+      "Android_6_0",
+      "Android_7_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G920F",
+    "device": "Samsung SM-G920F",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G920P",
+    "device": "Samsung SM-G920P",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_5_1",
+      "Android_6_0",
+      "Android_7_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G920T",
+    "device": "Samsung SM-G920T",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_5_1",
+      "Android_6_0",
+      "Android_7_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G920V",
+    "device": "Samsung SM-G920V",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_5_0",
+      "Android_6_0",
+      "Android_7_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G925F",
+    "device": "Samsung SM-G925F",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G925T",
+    "device": "Samsung SM-G925T",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0",
+      "Android_7_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G925V",
+    "device": "Samsung SM-G925V",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0",
+      "Android_7_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G928T",
+    "device": "Samsung SM-G928T",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0",
+      "Android_7_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G928V",
+    "device": "Samsung SM-G928V",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0",
+      "Android_7_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G930A",
+    "device": "Samsung SM-G930A",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0",
+      "Android_7_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G930P",
+    "device": "Samsung SM-G930P",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0",
+      "Android_7_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G930R4",
+    "device": "Samsung SM-G930R4",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0",
+      "Android_7_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G930T",
+    "device": "Samsung SM-G930T",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0",
+      "Android_7_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G930V",
+    "device": "Samsung SM-G930V",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0",
+      "Android_7_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G935A",
+    "device": "Samsung SM-G935A",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0",
+      "Android_7_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G935P",
+    "device": "Samsung SM-G935P",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0",
+      "Android_7_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G935T",
+    "device": "Samsung SM-G935T",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0",
+      "Android_7_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G935V",
+    "device": "Samsung SM-G935V",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0",
+      "Android_7_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G950U",
+    "device": "Samsung SM-G950U",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_7_0",
+      "Android_8_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G955U",
+    "device": "Samsung SM-G955U",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_7_0",
+      "Android_8_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G960U",
+    "device": "Samsung SM-G960U",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_8_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G965U",
+    "device": "Samsung SM-G965U",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_8_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-J100VPP",
+    "device": "Samsung SM-J100VPP",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_5_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-J120A",
+    "device": "Samsung SM-J120A",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-J120AZ",
+    "device": "Samsung SM-J120AZ",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-J320A",
+    "device": "Samsung SM-J320A",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0",
+      "Android_7_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-J320AZ",
+    "device": "Samsung SM-J320AZ",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0",
+      "Android_7_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-J320P",
+    "device": "Samsung SM-J320P",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_5_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-J320V",
+    "device": "Samsung SM-J320V",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0",
+      "Android_7_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-J327P",
+    "device": "Samsung SM-J327P",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-J700P",
+    "device": "Samsung SM-J700P",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0",
+      "Android_7_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-J700T",
+    "device": "Samsung SM-J700T",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0",
+      "Android_7_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-J700T1",
+    "device": "Samsung SM-J700T1",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0",
+      "Android_7_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-N900P",
+    "device": "Samsung SM-N900P",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_5_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-N900T",
+    "device": "Samsung SM-N900T",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_4_4",
+      "Android_5_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-N900V",
+    "device": "Samsung SM-N900V",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_5_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-N910A",
+    "device": "Samsung SM-N910A",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_5_0",
+      "Android_6_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-N910P",
+    "device": "Samsung SM-N910P",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_5_0",
+      "Android_5_1",
+      "Android_6_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-N910T",
+    "device": "Samsung SM-N910T",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_4_4",
+      "Android_5_0",
+      "Android_6_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-N910V",
+    "device": "Samsung SM-N910V",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_5_0",
+      "Android_6_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-N920A",
+    "device": "Samsung SM-N920A",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0",
+      "Android_7_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-N920P",
+    "device": "Samsung SM-N920P",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0",
+      "Android_7_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-N920T",
+    "device": "Samsung SM-N920T",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0",
+      "Android_7_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-N920V",
+    "device": "Samsung SM-N920V",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0",
+      "Android_7_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-N950U",
+    "device": "Samsung SM-N950U",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_7_1",
+      "Android_8_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-S320VL",
+    "device": "Samsung SM-S320VL",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-S550TL",
+    "device": "Samsung SM-S550TL",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-S820L",
+    "device": "Samsung SM-S820L",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_4_4"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-S902L",
+    "device": "Samsung SM-S902L",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_4_4"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-S920L",
+    "device": "Samsung SM-S920L",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_5_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-S975L",
+    "device": "Samsung SM-S975L",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_4_3"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-T217S",
+    "device": "Samsung SM-T217S",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_4_4"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-T230NU",
+    "device": "Samsung SM-T230NU",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_4_4"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-T280",
+    "device": "Samsung SM-T280",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_5_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-T337A",
+    "device": "Samsung SM-T337A",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_5_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-T350",
+    "device": "Samsung SM-T350",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0",
+      "Android_7_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-T377A",
+    "device": "Samsung SM-T377A",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-T377V",
+    "device": "Samsung SM-T377V",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0",
+      "Android_7_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-T530NU",
+    "device": "Samsung SM-T530NU",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_5_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-T550",
+    "device": "Samsung SM-T550",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-T580",
+    "device": "Samsung SM-T580",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0",
+      "Android_7_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "N9519",
+    "device": "ZTE N9519",
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "N9132",
+    "device": "ZTE Prestige",
+    "platform": "Android",
+    "platforms": [
+      "Android_5_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "Z820",
+    "device": "ZTE Z820",
+    "platform": "Android",
+    "platforms": [
+      "Android_5_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "Z828",
+    "device": "ZTE Z828",
+    "platform": "Android",
+    "platforms": [
+      "Android_5_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "Z959",
+    "device": "ZTE Z959",
+    "platform": "Android",
+    "platforms": [
+      "Android_5_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "Z970",
+    "device": "ZTE Z970",
+    "platform": "Android",
+    "platforms": [
+      "Android_4_4"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "Z981",
+    "device": "ZTE Z981",
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "LGMS330",
+    "device": "LG MS330",
+    "platform": "Android",
+    "platforms": [
+      "Android_5_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "LGMP260",
+    "device": "LG MP260",
+    "platform": "Android",
+    "platforms": [
+      "Android_7_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "LG-TP260",
+    "device": "LG TP260",
+    "platform": "Android",
+    "platforms": [
+      "Android_7_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "LG-LS777",
+    "device": "LG LS777",
+    "platform": "Android",
+    "platforms": [
+      "Android_7_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "LGMS550",
+    "device": "LG MS550",
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0",
+      "Android_7_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "LGMS631",
+    "device": "LG MS631",
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "LGMS428",
+    "device": "LG MS428",
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0",
+      "Android_7_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "LG-K330",
+    "device": "LG K330",
+    "platform": "Android",
+    "platforms": [
+      "Android_5_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-J327T1",
+    "device": "Samsung SM-J327T1",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_7_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-J727V",
+    "device": "Samsung SM-J727V",
+    "prefixes": [
+      "SAMSUNG"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android_7_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "Coolpad 3622A",
+    "device": "Coolpad 3622A",
+    "platform": "Android",
+    "platforms": [
+      "Android_5_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "LGLS676",
+    "device": "LG LS676",
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "LGLS675",
+    "device": "LG LS675",
+    "platform": "Android",
+    "platforms": [
+      "Android_5_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "LGMS210",
+    "device": "LG MS210",
+    "platform": "Android",
+    "platforms": [
+      "Android_7_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "LGL52VL",
+    "device": "LG L52VL",
+    "platform": "Android",
+    "platforms": [
+      "Android_5_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "LGLS775",
+    "device": "LG LS775",
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0",
+      "Android_7_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "LGLS450",
+    "device": "LG LS450",
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "LG-H634",
+    "device": "LG H634",
+    "platform": "Android",
+    "platforms": [
+      "Android_5_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "LG-M150",
+    "device": "LG M150",
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0",
+      "Android_7_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "LG-M153",
+    "device": "LG M153",
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "LG-M430",
+    "device": "LG M430",
+    "platform": "Android",
+    "platforms": [
+      "Android_7_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "LGMP450",
+    "device": "LG MP450",
+    "platform": "Android",
+    "platforms": [
+      "Android_7_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "LGLS755",
+    "device": "LG LS755",
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "Nexus 5X",
+    "device": "LG Nexus 5X",
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "Moto G (4)",
+    "device": "Motorola G4",
+    "platform": "Android",
+    "platforms": [
+      "Android_6_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "B160V",
+    "device": "BLU B160V",
+    "platform": "Android",
+    "platforms": [
+      "Android_14_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "TMRV075G",
+    "device": "T-Mobile REVVL 7 5G",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-A166U1",
+    "device": "Samsung SM-A166U1",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "CPH2515",
+    "device": "OnePlus CPH2515",
+    "platform": "Android",
+    "platforms": [
+      "Android_14_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-X210",
+    "device": "Samsung SM-X210",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "motorola edge 70 fusion",
+    "device": "Motorola Edge 70 Fusion",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-A037U",
+    "device": "Samsung SM-A037U",
+    "platform": "Android",
+    "platforms": [
+      "Android_13_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "T435D",
+    "device": "TCL T435D",
+    "platform": "KaiOS",
+    "platforms": [
+      "KaiOS_3_1"
+    ],
+    "extractFrom": [],
+    "prefixes": [
+      "TCL"
+    ]
+  },
+  {
+    "match": "B300V",
+    "device": "BLU B300V",
+    "platform": "KaiOS",
+    "platforms": [
+      "KaiOS_3_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "ATT_U1030AA",
+    "device": "AT&T U1030AA",
+    "platform": "KaiOS",
+    "platforms": [
+      "KaiOS_3_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "V2405A",
+    "device": "vivo V2405A",
+    "platform": "Android",
+    "platforms": [
+      "Android_15_0",
+      "Android_16_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone12,1",
+    "device": "Apple iPhone 11",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 13,
+    "source": "code",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone13,2",
+    "device": "Apple iPhone 12",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 14,
+    "source": "code",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone14,3",
+    "device": "Apple iPhone 13 Pro Max",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 15,
+    "source": "code",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone14,5",
+    "device": "Apple iPhone 13",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 15,
+    "source": "code",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone14,7",
+    "device": "Apple iPhone 14",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 16,
+    "source": "code",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone15,4",
+    "device": "Apple iPhone 15",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 17,
+    "source": "code",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone16,2",
+    "device": "Apple iPhone 15 Pro Max",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 17,
+    "source": "code",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone17,2",
+    "device": "Apple iPhone 16 Pro Max",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 18,
+    "source": "code",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone17,3",
+    "device": "Apple iPhone 16",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 18,
+    "source": "code",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone17,5",
+    "device": "Apple iPhone 16e",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 18,
+    "source": "code",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone18,2",
+    "device": "Apple iPhone 17 Pro Max",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 26,
+    "source": "code",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone11,8",
+    "device": "Apple iPhone XR",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 12,
+    "source": "code",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone15,3",
+    "device": "Apple iPhone 14 Pro Max",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 16,
+    "source": "code",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone17,1",
+    "device": "Apple iPhone 16 Pro",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 18,
+    "source": "code",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone17,4",
+    "device": "Apple iPhone 16 Plus",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 18,
+    "source": "code",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone18,1",
+    "device": "Apple iPhone 17 Pro",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 26,
+    "source": "code",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone18,3",
+    "device": "Apple iPhone 17",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 26,
+    "source": "code",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone 11",
+    "device": "Apple iPhone 11",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 13,
+    "source": "name",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone 11 Pro",
+    "device": "Apple iPhone 11 Pro",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 13,
+    "source": "name",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone 11 Pro Max",
+    "device": "Apple iPhone 11 Pro Max",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 13,
+    "source": "name",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone 12",
+    "device": "Apple iPhone 12",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 14,
+    "source": "name",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone 12 Pro",
+    "device": "Apple iPhone 12 Pro",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 14,
+    "source": "name",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone 12 Pro Max",
+    "device": "Apple iPhone 12 Pro Max",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 14,
+    "source": "name",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone 13",
+    "device": "Apple iPhone 13",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 15,
+    "source": "name",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone 13 Mini",
+    "device": "Apple iPhone 13 Mini",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 15,
+    "source": "name",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone 13 Pro",
+    "device": "Apple iPhone 13 Pro",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 15,
+    "source": "name",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone 13 Pro Max",
+    "device": "Apple iPhone 13 Pro Max",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 15,
+    "source": "name",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone 14",
+    "device": "Apple iPhone 14",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 16,
+    "source": "name",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone 15",
+    "device": "Apple iPhone 15",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 17,
+    "source": "name",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone 16",
+    "device": "Apple iPhone 16",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 18,
+    "source": "name",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone XR",
+    "device": "Apple iPhone XR",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 12,
+    "source": "name",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone XS Max",
+    "device": "Apple iPhone XS Max",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 12,
+    "source": "name",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone SE 3rd Gen",
+    "device": "Apple iPhone SE (3rd generation)",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 15,
+    "source": "name",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone 14 Pro Max",
+    "device": "Apple iPhone 14 Pro Max",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 16,
+    "source": "name",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone 16 Plus",
+    "device": "Apple iPhone 16 Plus",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 18,
+    "source": "name",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone 16 Pro",
+    "device": "Apple iPhone 16 Pro",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 18,
+    "source": "name",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone 17",
+    "device": "Apple iPhone 17",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 26,
+    "source": "name",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone 17 Pro",
+    "device": "Apple iPhone 17 Pro",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 26,
+    "source": "name",
+    "extractFrom": []
+  },
+  {
+    "match": "2312DRA50G",
+    "device": "Xiaomi Redmi Note 13 Pro 5G",
+    "platform": "Android",
+    "platforms": [
+      "Android_13_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-A376U",
+    "device": "Samsung SM-A376U",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0",
+      "Android_17_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-S135DL",
+    "device": "Samsung Galaxy A03s SM-S135DL",
+    "platform": "Android",
+    "platforms": [
+      "Android_13_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-A156U1",
+    "device": "Samsung Galaxy A15 5G SM-A156U1",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "Pixel 9",
+    "device": "Google Pixel 9",
+    "platform": "Android",
+    "platforms": [
+      "Android_17_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "motorola edge 2025",
+    "device": "Motorola edge 2025",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "moto g stylus - 2025",
+    "device": "Motorola moto g stylus - 2025",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G998U",
+    "device": "Samsung Galaxy S21 Ultra 5G SM-G998U",
+    "platform": "Android",
+    "platforms": [
+      "Android_15_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone13,4",
+    "device": "Apple iPhone 12 Pro Max",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 14,
+    "source": "code",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone14,8",
+    "device": "Apple iPhone 14 Plus",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 16,
+    "source": "code",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone15,5",
+    "device": "Apple iPhone 15 Plus",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 17,
+    "source": "code",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone18,5",
+    "device": "Apple iPhone 17e",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 26,
+    "source": "code",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone 14 Plus",
+    "device": "Apple iPhone 14 Plus",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 16,
+    "source": "name",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone 15 Plus",
+    "device": "Apple iPhone 15 Plus",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 17,
+    "source": "name",
+    "extractFrom": []
+  },
+  {
+    "match": "iPhone 17e",
+    "device": "Apple iPhone 17e",
+    "platform": "iOS",
+    "platforms": [
+      "iOS"
+    ],
+    "versionSet": "IOSReleases",
+    "versionsMin": 26,
+    "source": "name",
+    "extractFrom": []
+  },
+  {
+    "match": "Pixel",
+    "device": "Google Pixel",
+    "platform": "Android",
+    "platforms": [
+      "Android_8_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "Pixel 7",
+    "device": "Google Pixel 7",
+    "platform": "Android",
+    "platforms": [
+      "Android_14_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "Pixel 9 Pro XL",
+    "device": "Google Pixel 9 Pro XL",
+    "platform": "Android",
+    "platforms": [
+      "Android_17_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "Pixel Tablet",
+    "device": "Google Pixel Tablet",
+    "platform": "Android",
+    "platforms": [
+      "Android_17_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-S9110",
+    "device": "Samsung Galaxy S23 SM-S9110",
+    "platform": "Android",
+    "platforms": [
+      "Android_15_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G990U2",
+    "device": "Samsung Galaxy S21 FE 5G SM-G990U2",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "moto g play - 2023",
+    "device": "Motorola moto g play - 2023",
+    "platform": "Android",
+    "platforms": [
+      "Android_13_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "moto g power 5G - 2024",
+    "device": "Motorola moto g power 5G - 2024",
+    "platform": "Android",
+    "platforms": [
+      "Android_15_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "CKT_U1030AC",
+    "device": "Cricket Debut Flex",
+    "platform": "KaiOS",
+    "platforms": [
+      "KaiOS_3_1"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G970F",
+    "device": "Samsung Galaxy S10e SM-G970F",
+    "platform": "Android",
+    "platforms": [
+      "Android_10_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-S7210",
+    "device": "Samsung Galaxy S24 FE SM-S7210",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-S926W",
+    "device": "Samsung Galaxy S24+ SM-S926W",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G781U",
+    "device": "Samsung Galaxy S20 FE 5G SM-G781U",
+    "platform": "Android",
+    "platforms": [
+      "Android_13_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-G781V",
+    "device": "Samsung Galaxy S20 FE 5G SM-G781V",
+    "platform": "Android",
+    "platforms": [
+      "Android_13_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-F966U",
+    "device": "Samsung Galaxy Z Fold7 SM-F966U",
+    "platform": "Android",
+    "platforms": [
+      "Android_17_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-A528B",
+    "device": "Samsung Galaxy A52s 5G SM-A528B",
+    "platform": "Android",
+    "platforms": [
+      "Android_14_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-S921B",
+    "device": "Samsung Galaxy S24 SM-S921B",
+    "platform": "Android",
+    "platforms": [
+      "Android_14_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "Pixel 10 Pro XL",
+    "device": "Google Pixel 10 Pro XL",
+    "platform": "Android",
+    "platforms": [
+      "Android_17_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "moto g power - 2026",
+    "device": "Motorola moto g power - 2026",
+    "platform": "Android",
+    "platforms": [
+      "Android_16_0"
+    ],
+    "extractFrom": []
+  },
+  {
+    "match": "SM-S721U1",
+    "device": "Samsung Galaxy S24 FE SM-S721U1",
+    "platform": "Android",
+    "platforms": [
+      "Android_17_0"
+    ],
+    "extractFrom": [],
+    "source": "code"
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "division": "Delfi App on Android",
+  "sortIndex": 955,
+  "lite": false,
+  "standard": true,
+  "userAgents": [
+    {
+      "userAgent": "Delfi App on Android",
+      "browser": "delfi app",
+      "platform": "Android",
+      "engine": "Blink",
+      "device": "general Mobile Phone (Touch)",
+      "properties": {
+        "Parent": "DefaultProperties",
+        "Comment": "Delfi App on Android"
+      },
+      "children": [
+        {
+          "match": "Mozilla/5.0 Delfi* EmbeddedBrowser (Linux; Android 13; *; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/* Mobile Safari/537.36 DeviceUID: *"
+        },
+        {
+          "match": "Mozilla/5.0 Delfi* EmbeddedBrowser (Linux; Android 13; *; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/* Safari/537.36 DeviceUID: *",
+          "device": "general Tablet"
+        }
+      ]
+    }
+  ]
+}

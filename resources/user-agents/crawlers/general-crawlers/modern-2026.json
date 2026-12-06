@@ -1,0 +1,73 @@
+{
+  "division": "Modern Crawler Agents",
+  "sortIndex": 170,
+  "lite": false,
+  "standard": true,
+  "userAgents": [
+    {
+      "userAgent": "Google-CloudVertexBot",
+      "browser": "google-cloudvertexbot",
+      "properties": {"Parent": "DefaultProperties", "Comment": "Google-CloudVertexBot"},
+      "children": [
+        {"match": "Mozilla/5.0 (compatible; Google-CloudVertexBot; +https://cloud.google.com/vertex-ai-bot)"}
+      ]
+    },
+    {
+      "userAgent": "ChatGPT-User",
+      "browser": "chatgpt-user",
+      "properties": {"Parent": "DefaultProperties", "Comment": "ChatGPT-User"},
+      "children": [
+        {"match": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ChatGPT-User/1.0; +https://openai.com/bot", "properties": {"Version": "1.0"}}
+      ]
+    },
+    {
+      "userAgent": "SERankingBacklinksBot",
+      "browser": "serankingbacklinksbot",
+      "properties": {"Parent": "DefaultProperties", "Comment": "SERankingBacklinksBot"},
+      "children": [
+        {"match": "Mozilla/5.0 (compatible; SERankingBacklinksBot/1.0; +https://seranking.com/backlinks-crawler)", "properties": {"Version": "1.0"}}
+      ]
+    },
+    {
+      "userAgent": "ExaSearchBot",
+      "browser": "exasearchbot",
+      "properties": {"Parent": "DefaultProperties", "Comment": "ExaSearchBot"},
+      "children": [
+        {"match": "Mozilla/5.0 (compatible; ExaSearchBot/1.0; +https://crawler.exa.ai/)", "properties": {"Version": "1.0"}}
+      ]
+    },
+    {
+      "userAgent": "Impact.com Agent",
+      "browser": "impact-com-agent",
+      "properties": {"Parent": "DefaultProperties", "Comment": "Impact.com Agent"},
+      "children": [
+        {"match": "Mozilla/5.0 (compatible;Impact.com Agent) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
+      ]
+    },
+    {
+      "userAgent": "Reflectionbot",
+      "browser": "reflectionbot",
+      "properties": {"Parent": "DefaultProperties", "Comment": "Reflectionbot"},
+      "children": [
+        {"match": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Reflectionbot/1.0; +https://reflection.ai/bot) Chrome/* Safari/*", "properties": {"Version": "1.0"}}
+      ]
+    },
+    {
+      "userAgent": "KeenableBot",
+      "browser": "keenablebot",
+      "properties": {"Parent": "DefaultProperties", "Comment": "KeenableBot"},
+      "children": [
+        {"match": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; KeenableBot/1.0; +https://keenable.ai/bot)", "properties": {"Version": "1.0"}}
+      ]
+    },
+    {
+      "userAgent": "Amazonbot verified format",
+      "browser": "amazonbot",
+      "properties": {"Parent": "DefaultProperties", "Comment": "Amazonbot"},
+      "children": [
+        {"match": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Amazonbot/0.1) Chrome/* Safari/*", "properties": {"Version": "0.1"}},
+        {"match": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Amazonbot/0.1; +https://developer.amazon.com/support/amazonbot) Chrome/* Safari/*", "properties": {"Version": "0.1"}}
+      ]
+    }
+  ]
+}

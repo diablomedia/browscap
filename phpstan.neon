@@ -115,7 +115,7 @@ parameters:
       message: '~array{division: array{}} given~'
       path: tests/BrowscapTest/Data/Validator/DivisionDataValidatorTest.php
     -
-      message: '~array<string, string>}>}>}, array{} given~'
+      message: '~Parameter #1 \$divisionData of method Browscap\\Data\\Validator\\DivisionDataValidator::validate\(\) expects .*array\{\} given~s'
       path: tests/BrowscapTest/Data/Validator/DivisionDataValidatorTest.php
     -
       message: "~array{abc: array{properties: array{abc: 'def'}, standard: false, lite: false}} given~"

@@ -1,0 +1,22 @@
+{
+  "division": "WhereGoes Redirect Checker",
+  "sortIndex": 130,
+  "lite": false,
+  "standard": true,
+  "userAgents": [
+    {
+      "userAgent": "WhereGoes Redirect Checker",
+      "browser": "wheregoes redirect checker",
+      "properties": {
+        "Parent": "DefaultProperties",
+        "Comment": "WhereGoes Redirect Checker"
+      },
+      "children": [
+        {
+          "match": "Wheregoes.com Redirect Checker/1.0",
+          "properties": {"Version": "1.0"}
+        }
+      ]
+    }
+  ]
+}

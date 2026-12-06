@@ -1,0 +1,13 @@
+{
+  "vivo V2405A": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "X200 Pro",
+      "Device_Code_Name": "V2405A",
+      "Device_Maker": "vivo",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "vivo"
+    },
+    "standard": true
+  }
+}

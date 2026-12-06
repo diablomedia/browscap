@@ -1,6 +1,8 @@
 {
   "division": "Android WebView #MAJORVER#.#MINORVER#",
   "versions": [145, 144, 143, 142, 141, 140, 139, 138, 137, 136, 135, 134, 133, 132, 131, 130, 129, 128, 127, 126, 125, 124, 123, 122, 121, 120, 119, 118, 117, 116, 115, 114, 113, 112, 111, 110, 109, 108, 107, 106, 105, 104, 103, 102, 101, 100, 99, 98, 97, 96, 95, 94, 93, 92, 91, 90, 89, 88, 87, 86, 85, 84, 83],
+  "platformVersionSet": "AndroidMajor",
+  "platformVersionsMin": 5,
   "sortIndex": 954,
   "lite": true,
   "standard": true,
@@ -299,15 +301,11 @@
         {
           "match": "Mozilla/5.0 (#PLATFORM#)*applewebkit*(*khtml*like*gecko*)*Version/*Chrome/#MAJORVER#.#MINORVER#*Mobile*Safari*",
           "platforms": [
-            "Android_13_0",
-            "Android_12_0",
-            "Android_11_0",
-            "Android_10_0",
-            "Android_9_0",
-            "Android_8_1", "Android_8_0",
-            "Android_7_1", "Android_7_0",
-            "Android_6_0",
-            "Android_5_1", "Android_5_0",
+            "Android_Major",
+            "Android_Major_Zero",
+            "Android_8_1",
+            "Android_7_1",
+            "Android_5_1",
             "Android"
           ]
         },
@@ -315,15 +313,11 @@
           "match": "Mozilla/5.0 (#PLATFORM#)*applewebkit*(*khtml*like*gecko*)*Version/*Chrome/#MAJORVER#.#MINORVER#*Safari*",
           "device": "general Tablet",
           "platforms": [
-            "Android_13_0",
-            "Android_12_0",
-            "Android_11_0",
-            "Android_10_0",
-            "Android_9_0",
-            "Android_8_1", "Android_8_0",
-            "Android_7_1", "Android_7_0",
-            "Android_6_0",
-            "Android_5_1", "Android_5_0",
+            "Android_Major",
+            "Android_Major_Zero",
+            "Android_8_1",
+            "Android_7_1",
+            "Android_5_1",
             "Android"
           ]
         }

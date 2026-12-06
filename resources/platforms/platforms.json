@@ -2087,6 +2087,15 @@
       "Platform_Bits": 64
     }
   },
+  "ipadOS_Versioned": {
+    "match": "*CPU OS #PLATFORMMAJORVER#?#PLATFORMMINORVER#* like Mac OS X*",
+    "lite": false,
+    "standard": true,
+    "inherits": "ipadOS",
+    "properties": {
+      "Platform_Version": "#PLATFORMMAJORVER#.#PLATFORMMINORVER#"
+    }
+  },
   "iOS_A_dynamic_11+": {
     "match": "*CPU iPhone OS #MAJORVER#?#MINORVER#* like Mac OS X*",
     "lite": false,
@@ -2094,6 +2103,15 @@
     "inherits": "iOS_A_11_0",
     "properties": {
       "Platform_Version": "#MAJORVER#.#MINORVER#"
+    }
+  },
+  "iOS_A_Versioned": {
+    "match": "*CPU iPhone OS #PLATFORMMAJORVER#?#PLATFORMMINORVER#* like Mac OS X*",
+    "lite": false,
+    "standard": true,
+    "inherits": "iOS_A_11_0",
+    "properties": {
+      "Platform_Version": "#PLATFORMMAJORVER#.#PLATFORMMINORVER#"
     }
   },
   "iOS_A_dynamic": {
@@ -3891,6 +3909,15 @@
       "Platform_Version": "#MAJORVER#.#MINORVER#"
     }
   },
+  "Tizen_6_5": {
+    "match": "*Linux*Tizen 6.5*",
+    "lite": false,
+    "standard": true,
+    "inherits": "Tizen",
+    "properties": {
+      "Platform_Version": "6.5"
+    }
+  },
   "Tizen_4_0": {
     "match": "*Linux*Tizen 4.0*",
     "lite": false,
@@ -4735,6 +4762,69 @@
     "inherits": "Android",
     "properties": {
       "Platform_Version": "#MAJORVER#.#MINORVER#"
+    }
+  },
+  "Android_Major": {
+    "match": "*Linux*Android?#PLATFORMVER#;*",
+    "lite": false,
+    "standard": true,
+    "inherits": "Android",
+    "properties": {
+      "Platform_Version": "#PLATFORMVER#.0"
+    }
+  },
+  "Android_Major_Zero": {
+    "match": "*Linux*Android?#PLATFORMVER#.0*",
+    "lite": false,
+    "standard": true,
+    "inherits": "Android",
+    "properties": {
+      "Platform_Version": "#PLATFORMVER#.0"
+    }
+  },
+  "AndroidMobile_Major": {
+    "match": "*Android #PLATFORMVER#;*Mobile*",
+    "lite": false,
+    "standard": true,
+    "inherits": "AndroidMobile",
+    "properties": {
+      "Platform_Version": "#PLATFORMVER#.0"
+    }
+  },
+  "AndroidTablet_Major": {
+    "match": "*Android #PLATFORMVER#;*Tablet*",
+    "lite": false,
+    "standard": true,
+    "inherits": "AndroidTablet",
+    "properties": {
+      "Platform_Version": "#PLATFORMVER#.0"
+    }
+  },
+  "Android_17_0": {
+    "match": "*Linux*Android?17;*",
+    "lite": false,
+    "standard": true,
+    "inherits": "Android",
+    "properties": {
+      "Platform_Version": "17.0"
+    }
+  },
+  "Android_16_0": {
+    "match": "*Linux*Android?16;*",
+    "lite": false,
+    "standard": true,
+    "inherits": "Android",
+    "properties": {
+      "Platform_Version": "16.0"
+    }
+  },
+  "Android_15_0": {
+    "match": "*Linux*Android?15;*",
+    "lite": false,
+    "standard": true,
+    "inherits": "Android",
+    "properties": {
+      "Platform_Version": "15.0"
     }
   },
   "Android_14_0": {
@@ -7133,6 +7223,15 @@
       "Win32": false,
       "Browser_Bits": 32,
       "Platform_Bits": 32
+    }
+  },
+  "KaiOS_3_1": {
+    "match": "*KaiOS/3.1*",
+    "lite": false,
+    "standard": true,
+    "inherits": "KaiOS",
+    "properties": {
+      "Platform_Version": "3.1"
     }
   },
   "KaiOS_2_0": {

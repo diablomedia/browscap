@@ -1,0 +1,79 @@
+{
+  "Google Pixel 7": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Pixel 7",
+      "Device_Code_Name": "Pixel 7",
+      "Device_Maker": "Google",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Google"
+    },
+    "standard": true
+  },
+  "Google Pixel 9 Pro XL": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Pixel 9 Pro XL",
+      "Device_Code_Name": "Pixel 9 Pro XL",
+      "Device_Maker": "Google",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Google"
+    },
+    "standard": true
+  },
+  "Samsung Galaxy S23 SM-S9110": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy S23",
+      "Device_Code_Name": "SM-S9110",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung Galaxy S21 FE 5G SM-G990U2": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy S21 FE 5G",
+      "Device_Code_Name": "SM-G990U2",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Motorola moto g play - 2023": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "moto g play - 2023",
+      "Device_Code_Name": "moto g play - 2023",
+      "Device_Maker": "Motorola",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Motorola"
+    },
+    "standard": true
+  },
+  "Motorola moto g power 5G - 2024": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "moto g power 5G - 2024",
+      "Device_Code_Name": "moto g power 5G - 2024",
+      "Device_Maker": "Motorola",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Motorola"
+    },
+    "standard": true
+  },
+  "Cricket Debut Flex": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Debut Flex",
+      "Device_Code_Name": "CKT_U1030AC",
+      "Device_Maker": "Cricket Wireless",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Cricket"
+    },
+    "standard": true
+  }
+}

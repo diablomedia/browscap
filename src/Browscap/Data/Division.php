@@ -8,7 +8,7 @@ namespace Browscap\Data;
  * Represents a useragent division as defined in the resources/user-agents directory
  *
  * @phpstan-import-type UserAgentData from UserAgent
- * @phpstan-type DivisionData array{division: string, versions?: array<int, int|string>, sortIndex: positive-int, lite: bool, standard: bool, userAgents: array<int, UserAgentData>}
+ * @phpstan-type DivisionData array{division: string, versions?: array<int, int|string>, platformVersions?: array<int, int|string>, deviceVersions?: array<int, int|string>, versionSet?: string, versionsMin?: int, versionsMax?: int, platformVersionSet?: string, platformVersionsMin?: int, platformVersionsMax?: int, sortIndex: positive-int, lite: bool, standard: bool, userAgents: array<int, UserAgentData>}
  */
 class Division
 {
@@ -34,6 +34,18 @@ class Division
     private array $versions = [];
 
     /**
+     * @var array<int, int|string>
+     * @phpcsSuppress SlevomatCodingStandard.Classes.RequireConstructorPropertyPromotion.RequiredConstructorPropertyPromotion
+     */
+    private array $platformVersions = [];
+
+    /**
+     * @var array<int, int|string>
+     * @phpcsSuppress SlevomatCodingStandard.Classes.RequireConstructorPropertyPromotion.RequiredConstructorPropertyPromotion
+     */
+    private array $deviceVersions = [];
+
+    /**
      * @var UserAgent[]
      * @phpcsSuppress SlevomatCodingStandard.Classes.RequireConstructorPropertyPromotion.RequiredConstructorPropertyPromotion
      */
@@ -42,6 +54,8 @@ class Division
     /**
      * @param UserAgent[]            $userAgents
      * @param array<int, int|string> $versions
+     * @param array<int, int|string> $platformVersions
+     * @param array<int, int|string> $deviceVersions
      *
      * @throws void
      */
@@ -53,14 +67,18 @@ class Division
         bool $standard,
         array $versions,
         string $fileName,
+        array $platformVersions = [],
+        array $deviceVersions = [],
     ) {
-        $this->name       = $name;
-        $this->sortIndex  = $sortIndex;
-        $this->userAgents = $userAgents;
-        $this->lite       = $lite;
-        $this->standard   = $standard;
-        $this->versions   = $versions;
-        $this->fileName   = $fileName;
+        $this->name             = $name;
+        $this->sortIndex        = $sortIndex;
+        $this->userAgents       = $userAgents;
+        $this->lite             = $lite;
+        $this->standard         = $standard;
+        $this->versions         = $versions;
+        $this->platformVersions = $platformVersions;
+        $this->deviceVersions   = $deviceVersions;
+        $this->fileName         = $fileName;
     }
 
     /** @throws void */
@@ -105,6 +123,18 @@ class Division
     public function getVersions(): array
     {
         return $this->versions;
+    }
+
+    /** @return array<int, int|string> */
+    public function getPlatformVersions(): array
+    {
+        return $this->platformVersions;
+    }
+
+    /** @return array<int, int|string> */
+    public function getDeviceVersions(): array
+    {
+        return $this->deviceVersions;
     }
 
     /** @throws void */

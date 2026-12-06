@@ -999,6 +999,11 @@
           ]
         },
         {
+          "match": "*FBAN/FB4A;FBAV/*FBDV/SM-S166V;FBSV/16;*",
+          "platforms": ["Android_16_0"],
+          "device": "Samsung SM-S166V"
+        },
+        {
           "match": "*FBAN/*FBAV/*#DEVICE#*",
           "engine": "WebKit",
           "devices": {

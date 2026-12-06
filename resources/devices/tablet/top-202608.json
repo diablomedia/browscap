@@ -1,0 +1,57 @@
+{
+  "TCL 9185W": {
+    "type": "tablet",
+    "properties": {
+      "Device_Name": "REVVL Tab 2 5G",
+      "Device_Code_Name": "9185W",
+      "Device_Maker": "TCL Communication Ltd.",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "TCL"
+    },
+    "standard": true
+  },
+  "Amazon KFTUWI": {
+    "type": "tablet",
+    "properties": {
+      "Device_Name": "Fire HD 10 (2023)",
+      "Device_Code_Name": "KFTUWI",
+      "Device_Maker": "Amazon.com, Inc.",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Amazon"
+    },
+    "standard": true
+  },
+  "Amazon KFTRWI": {
+    "type": "tablet",
+    "properties": {
+      "Device_Name": "Fire HD 10 (2021)",
+      "Device_Code_Name": "KFTRWI",
+      "Device_Maker": "Amazon.com, Inc.",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Amazon"
+    },
+    "standard": true
+  },
+  "Amazon KFONWI": {
+    "type": "tablet",
+    "properties": {
+      "Device_Name": "Fire HD 8 (2020)",
+      "Device_Code_Name": "KFONWI",
+      "Device_Maker": "Amazon.com, Inc.",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Amazon"
+    },
+    "standard": true
+  },
+  "Amazon KFMAWI": {
+    "type": "tablet",
+    "properties": {
+      "Device_Name": "Fire HD 10 (2019)",
+      "Device_Code_Name": "KFMAWI",
+      "Device_Maker": "Amazon.com, Inc.",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Amazon"
+    },
+    "standard": true
+  }
+}

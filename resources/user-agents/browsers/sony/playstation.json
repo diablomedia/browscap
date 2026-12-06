@@ -5,6 +5,22 @@
   "standard": true,
   "userAgents": [
     {
+      "userAgent": "PlayStation 5 Browser",
+      "browser": "playstation browser",
+      "engine": "WebKit",
+      "device": "Sony PS5",
+      "properties": {
+        "Parent": "DefaultProperties",
+        "Comment": "PlayStation 5 Browser"
+      },
+      "children": [
+        {"match": "Mozilla/5.0 (PlayStation; PlayStation 5/13.00) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15"},
+        {"match": "Mozilla/5.0 (PlayStation; PlayStation 5/13.20) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15"},
+        {"match": "Mozilla/5.0 (PlayStation; PlayStation 5/13.40) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15"},
+        {"match": "Mozilla/5.0 (PlayStation; PlayStation 5/13.60) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15"}
+      ]
+    },
+    {
       "userAgent": "Playstation Browser",
       "browser": "playstation browser",
       "platform": "OrbisOS",

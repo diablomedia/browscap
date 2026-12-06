@@ -1,0 +1,607 @@
+{
+  "FOXX A67L": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "A67L",
+      "Device_Code_Name": "A67L",
+      "Device_Maker": "FOXX Development Inc.",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "FOXX"
+    },
+    "standard": true
+  },
+  "BLU B1660V": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "B1660V",
+      "Device_Code_Name": "B1660V",
+      "Device_Maker": "BLU",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "BLU"
+    },
+    "standard": true
+  },
+  "T-Mobile REVVL 8": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "REVVL 8",
+      "Device_Code_Name": "TMRV085G",
+      "Device_Maker": "Luxshare Precision Limited",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "T-Mobile"
+    },
+    "standard": true
+  },
+  "TCL K32 5G": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "K32 5G",
+      "Device_Code_Name": "T513W",
+      "Device_Maker": "TCL Communication Ltd.",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "TCL"
+    },
+    "standard": true
+  },
+  "Coosea SN333C": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "SN333C",
+      "Device_Code_Name": "SN333C",
+      "Device_Maker": "COOSEA GROUP (HK) COMPANY LIMITED",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Coosea"
+    },
+    "standard": true
+  },
+  "Motorola Moto Edge 50 Ultra": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Moto Edge 50 Ultra",
+      "Device_Code_Name": "Moto Edge 50 Ultra",
+      "Device_Maker": "Motorola",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Motorola"
+    },
+    "standard": true
+  },
+  "Google Pixel 6": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Pixel 6",
+      "Device_Code_Name": "Pixel 6",
+      "Device_Maker": "Google",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Google"
+    },
+    "standard": true
+  },
+  "Google Pixel 8a": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Pixel 8a",
+      "Device_Code_Name": "Pixel 8a",
+      "Device_Maker": "Google",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Google"
+    },
+    "standard": true
+  },
+  "Google Pixel 9 Pro": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Pixel 9 Pro",
+      "Device_Code_Name": "Pixel 9 Pro",
+      "Device_Maker": "Google",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Google"
+    },
+    "standard": true
+  },
+  "Samsung SM-A125U": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "SM-A125U",
+      "Device_Code_Name": "SM-A125U",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung SM-A146U": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy A14 5G",
+      "Device_Code_Name": "SM-A146U",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung SM-A156U": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy A15 5G",
+      "Device_Code_Name": "SM-A156U",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung SM-A166U": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy A16 5G",
+      "Device_Code_Name": "SM-A166U",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung SM-A176U": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy A17 5G",
+      "Device_Code_Name": "SM-A176U",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung SM-A326U": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy A32 5G",
+      "Device_Code_Name": "SM-A326U",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung SM-A356U": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "SM-A356U",
+      "Device_Code_Name": "SM-A356U",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung SM-A366U": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy A36 5G",
+      "Device_Code_Name": "SM-A366U",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung SM-A546U": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy A54 5G",
+      "Device_Code_Name": "SM-A546U",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung SM-F946B": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "SM-F946B",
+      "Device_Code_Name": "SM-F946B",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung SM-G981B": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy S20 5G",
+      "Device_Code_Name": "SM-G981B",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung SM-G991B": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "SM-G991B",
+      "Device_Code_Name": "SM-G991B",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung SM-G991U": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy S21 5G",
+      "Device_Code_Name": "SM-G991U",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung SM-S146VL": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy A14 5G",
+      "Device_Code_Name": "SM-S146VL",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung SM-S156V": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy A15 5G",
+      "Device_Code_Name": "SM-S156V",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung SM-S166V": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy A16 5G",
+      "Device_Code_Name": "SM-S166V",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung SM-S176V": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "SM-S176V",
+      "Device_Code_Name": "SM-S176V",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung SM-S266V": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "SM-S266V",
+      "Device_Code_Name": "SM-S266V",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung SM-S711U": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy S23 FE",
+      "Device_Code_Name": "SM-S711U",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung SM-S721U": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy S24 FE",
+      "Device_Code_Name": "SM-S721U",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung SM-S731U": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy S25 FE",
+      "Device_Code_Name": "SM-S731U",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung SM-S901U": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy S22",
+      "Device_Code_Name": "SM-S901U",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung SM-S906U": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy S22+",
+      "Device_Code_Name": "SM-S906U",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung SM-S908U": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy S22 Ultra",
+      "Device_Code_Name": "SM-S908U",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung SM-S911U": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy S23",
+      "Device_Code_Name": "SM-S911U",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung SM-S916U": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy S23+",
+      "Device_Code_Name": "SM-S916U",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung SM-S918U": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy S23 Ultra",
+      "Device_Code_Name": "SM-S918U",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung SM-S921U": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy S24",
+      "Device_Code_Name": "SM-S921U",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung SM-S926U": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy S24+",
+      "Device_Code_Name": "SM-S926U",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung SM-S928U": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy S24 Ultra",
+      "Device_Code_Name": "SM-S928U",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung SM-S931B": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "SM-S931B",
+      "Device_Code_Name": "SM-S931B",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung SM-S931U": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy S25",
+      "Device_Code_Name": "SM-S931U",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung SM-S936U": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy S25+",
+      "Device_Code_Name": "SM-S936U",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung SM-S938U": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy S25 Ultra",
+      "Device_Code_Name": "SM-S938U",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung SM-S942U": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "SM-S942U",
+      "Device_Code_Name": "SM-S942U",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung SM-S946B": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "SM-S946B",
+      "Device_Code_Name": "SM-S946B",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung SM-S947U": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "SM-S947U",
+      "Device_Code_Name": "SM-S947U",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung SM-S948U": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "SM-S948U",
+      "Device_Code_Name": "SM-S948U",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Motorola moto g - 2025": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "moto g - 2025",
+      "Device_Code_Name": "moto g - 2025",
+      "Device_Maker": "Motorola",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Motorola"
+    },
+    "standard": true
+  },
+  "Motorola moto g - 2026": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "moto g - 2026",
+      "Device_Code_Name": "moto g - 2026",
+      "Device_Maker": "Motorola",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Motorola"
+    },
+    "standard": true
+  },
+  "Motorola moto g 5G - 2024": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "moto g 5G - 2024",
+      "Device_Code_Name": "moto g 5G - 2024",
+      "Device_Maker": "Motorola",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Motorola"
+    },
+    "standard": true
+  },
+  "Motorola moto g play - 2024": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "moto g play - 2024",
+      "Device_Code_Name": "moto g play - 2024",
+      "Device_Maker": "Motorola",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Motorola"
+    },
+    "standard": true
+  },
+  "Motorola moto g play - 2026": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "moto g play - 2026",
+      "Device_Code_Name": "moto g play - 2026",
+      "Device_Maker": "Motorola",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Motorola"
+    },
+    "standard": true
+  },
+  "Motorola moto g power - 2025": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "moto g power - 2025",
+      "Device_Code_Name": "moto g power - 2025",
+      "Device_Maker": "Motorola",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Motorola"
+    },
+    "standard": true
+  },
+  "Motorola moto g pure": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "moto g pure",
+      "Device_Code_Name": "moto g pure",
+      "Device_Maker": "Motorola",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Motorola"
+    },
+    "standard": true
+  },
+  "Motorola moto g stylus 5G - 2024": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "moto g stylus 5G - 2024",
+      "Device_Code_Name": "moto g stylus 5G - 2024",
+      "Device_Maker": "Motorola",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Motorola"
+    },
+    "standard": true
+  }
+}

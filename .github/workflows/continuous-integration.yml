@@ -15,6 +15,43 @@ env:
   TOOLS: "composer:v2"
 
 jobs:
+  compact-parity:
+    name: "Compact versus legacy parser parity"
+    runs-on: "ubuntu-latest"
+    steps:
+      - name: "Checkout builder"
+        uses: "actions/checkout@v7"
+
+      - name: "Checkout compact parser"
+        uses: "actions/checkout@v7"
+        with:
+          repository: "diablomedia/browscap-php"
+          ref: "7.8.x"
+          path: "local-parser"
+
+      - name: "Install PHP"
+        uses: "shivammathur/setup-php@2.40.0"
+        with:
+          php-version: "8.3"
+          extensions: "${{ env.PHP_EXTENSIONS }}"
+          ini-values: "${{ env.PHP_INI_VALUES }}"
+          coverage: "none"
+          tools: "${{ env.TOOLS }}"
+
+      - name: "Install dependencies"
+        uses: "ramsey/composer-install@v4"
+        with:
+          composer-options: "${{ env.COMPOSER_OPTIONS }} --prefer-stable"
+
+      - name: "Build both formats"
+        run: |
+          mkdir -p "$RUNNER_TEMP/browscap-compact-parity"
+          php -d memory_limit=2G bin/browscap build 9001 --no-zip --output="$RUNNER_TEMP/browscap-compact-parity"
+
+      - name: "Check compact parity on fixtures and historical agents"
+        run: |
+          php -d memory_limit=2G bin/compact-parity "$RUNNER_TEMP/browscap-compact-parity" "$GITHUB_WORKSPACE/local-parser" tests/corpus/top-1000-201708.txt tests/corpus/top-1000-202604.txt tests/corpus/top-1000-202605.txt tests/corpus/top-1000-202606.txt tests/corpus/top-1000-202607.txt tests/corpus/top-1000-202608.txt tests/corpus/top-1000-202609.txt tests/corpus/top-1000-202610.txt tests/corpus/top-1000-202611.txt --baseline=tests/compact-parity-baseline.json
+
   validate:
     name: "Validate composer"
 

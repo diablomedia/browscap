@@ -1,0 +1,45 @@
+{
+  "division": "Chrome #MAJORVER#.#MINORVER# generic for Android",
+  "versionSet": "ChromeMajor",
+  "versionsMin": 83,
+  "versionsMax": 135,
+  "platformVersionSet": "AndroidMajor",
+  "platformVersionsMin": 5,
+  "sortIndex": 1146,
+  "lite": true,
+  "standard": true,
+  "userAgents": [
+    {
+      "userAgent": "Chrome #MAJORVER#.#MINORVER# generic for Android",
+      "browser": "chrome",
+      "platform": "Android",
+      "engine": "Blink",
+      "device": "general Mobile Phone (Touch)",
+      "properties": {
+        "Parent": "DefaultProperties",
+        "Comment": "Chrome #MAJORVER#.#MINORVER#",
+        "Version": "#MAJORVER#.#MINORVER#"
+      },
+      "children": [
+        {
+          "match": "Mozilla/5.0 (#PLATFORM#) applewebkit* (*khtml*like*gecko*) Chrome/#MAJORVER#.#MINORVER#*Mobile Safari/*",
+          "platforms": ["Android_Major", "Android_Major_Zero"]
+        },
+        {
+          "match": "Mozilla/5.0 (#PLATFORM#) applewebkit* (*khtml*like*gecko*) Chrome/#MAJORVER#.#MINORVER#*Mobile Safari/*",
+          "platforms": ["Android_8_1", "Android_7_1", "Android_5_1", "Android"]
+        },
+        {
+          "match": "Mozilla/5.0 (#PLATFORM#) applewebkit* (*khtml*like*gecko*) Chrome/#MAJORVER#.#MINORVER#*Safari/*",
+          "device": "general Tablet",
+          "platforms": ["Android_Major", "Android_Major_Zero"]
+        },
+        {
+          "match": "Mozilla/5.0 (#PLATFORM#) applewebkit* (*khtml*like*gecko*) Chrome/#MAJORVER#.#MINORVER#*Safari/*",
+          "device": "general Tablet",
+          "platforms": ["Android_8_1", "Android_7_1", "Android_5_1", "Android"]
+        }
+      ]
+    }
+  ]
+}

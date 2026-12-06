@@ -1,0 +1,13 @@
+{
+  "Google Pixel Tablet": {
+    "type": "tablet",
+    "properties": {
+      "Device_Name": "Pixel Tablet",
+      "Device_Code_Name": "Pixel Tablet",
+      "Device_Maker": "Google",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Google"
+    },
+    "standard": true
+  }
+}

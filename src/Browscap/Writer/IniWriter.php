@@ -29,7 +29,7 @@ use const PHP_EOL;
 class IniWriter implements WriterInterface
 {
     /** @var resource */
-    private $file;
+    protected $file;
 
     private FormatterInterface $formatter;
 
@@ -236,8 +236,8 @@ class IniWriter implements WriterInterface
     /**
      * renders all found useragents into a string
      *
-     * @param array<string, int|string|true>            $section
-     * @param array<string, array<string, bool|string>> $sections
+     * @param array<string, bool|int|string>                $section
+     * @param array<string, array<string, bool|int|string>> $sections
      *
      * @throws InvalidArgumentException
      * @throws Exception

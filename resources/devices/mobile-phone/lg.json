@@ -2749,6 +2749,17 @@
     },
     "standard": false
   },
+  "LG LS755": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "X Power",
+      "Device_Code_Name": "LS755",
+      "Device_Maker": "LG",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "LG"
+    },
+    "standard": false
+  },
   "LG LS770": {
     "type": "mobile-phone",
     "properties": {
@@ -2765,6 +2776,17 @@
     "properties": {
       "Device_Name": "Stylus 2",
       "Device_Code_Name": "LS775",
+      "Device_Maker": "LG",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "LG"
+    },
+    "standard": false
+  },
+  "LG LS777": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Stylo 3",
+      "Device_Code_Name": "LS777",
       "Device_Maker": "LG",
       "Device_Pointing_Method": "touchscreen",
       "Device_Brand_Name": "LG"
@@ -2914,11 +2936,44 @@
     },
     "standard": false
   },
+  "LG M150": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Phoenix 3",
+      "Device_Code_Name": "M150",
+      "Device_Maker": "LG",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "LG"
+    },
+    "standard": false
+  },
+  "LG M153": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Fortune",
+      "Device_Code_Name": "M153",
+      "Device_Maker": "LG",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "LG"
+    },
+    "standard": false
+  },
   "LG M210": {
     "type": "mobile-phone",
     "properties": {
       "Device_Name": "Aristo (T-Mobile)",
       "Device_Code_Name": "M210",
+      "Device_Maker": "LG",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "LG"
+    },
+    "standard": false
+  },
+  "LG M430": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Stylo 3",
+      "Device_Code_Name": "M430",
       "Device_Maker": "LG",
       "Device_Pointing_Method": "touchscreen",
       "Device_Brand_Name": "LG"
@@ -3046,6 +3101,28 @@
     },
     "standard": false
   },
+  "LG MP260": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "K20 Plus (MetroPCS)",
+      "Device_Code_Name": "MP260",
+      "Device_Maker": "LG",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "LG"
+    },
+    "standard": false
+  },
+  "LG MP450": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Stylo 3 Plus",
+      "Device_Code_Name": "MP450",
+      "Device_Maker": "LG",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "LG"
+    },
+    "standard": false
+  },
   "LG MS210": {
     "type": "mobile-phone",
     "properties": {
@@ -3060,7 +3137,7 @@
   "LG MS330": {
     "type": "mobile-phone",
     "properties": {
-      "Device_Name": "Tribute 5 (MetroPCS)",
+      "Device_Name": "K7 (MetroPCS)",
       "Device_Code_Name": "MS330",
       "Device_Maker": "LG",
       "Device_Pointing_Method": "touchscreen",
@@ -3504,6 +3581,17 @@
       "Device_Code_Name": "TM520",
       "Device_Maker": "LG",
       "Device_Pointing_Method": "unknown",
+      "Device_Brand_Name": "LG"
+    },
+    "standard": false
+  },
+  "LG TP260": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "K20 Plus (T-Mobile)",
+      "Device_Code_Name": "TP260",
+      "Device_Maker": "LG",
+      "Device_Pointing_Method": "touchscreen",
       "Device_Brand_Name": "LG"
     },
     "standard": false

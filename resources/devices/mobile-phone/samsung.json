@@ -7347,6 +7347,17 @@
     },
     "standard": false
   },
+  "Samsung SM-J327T1": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy J3 Prime",
+      "Device_Code_Name": "SM-J327T1",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": false
+  },
   "Samsung SM-J500F": {
     "type": "mobile-phone",
     "properties": {
@@ -7495,6 +7506,17 @@
     "properties": {
       "Device_Name": "Galaxy J7 (2016)",
       "Device_Code_Name": "SM-J710MN",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": false
+  },
+  "Samsung SM-J727V": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy J7 V",
+      "Device_Code_Name": "SM-J727V",
       "Device_Maker": "Samsung",
       "Device_Pointing_Method": "touchscreen",
       "Device_Brand_Name": "Samsung"

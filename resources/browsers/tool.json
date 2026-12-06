@@ -1,4 +1,31 @@
 {
+  "wheregoes redirect checker": {
+    "type": "tool",
+    "properties": {
+      "Browser": "WhereGoes Redirect Checker",
+      "Browser_Maker": "WhereGoes"
+    },
+    "lite": false,
+    "standard": true
+  },
+  "bun": {
+    "type": "tool",
+    "properties": {
+      "Browser": "Bun",
+      "Browser_Maker": "Oven"
+    },
+    "lite": false,
+    "standard": true
+  },
+  "aiohttp": {
+    "type": "tool",
+    "properties": {
+      "Browser": "aiohttp",
+      "Browser_Maker": "aio-libs"
+    },
+    "lite": false,
+    "standard": true
+  },
   "gvfs": {
     "type": "tool",
     "properties": {

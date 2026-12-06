@@ -1,0 +1,123 @@
+{
+  "Samsung Galaxy S10e SM-G970F": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy S10e",
+      "Device_Code_Name": "SM-G970F",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung Galaxy S24 FE SM-S7210": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy S24 FE",
+      "Device_Code_Name": "SM-S7210",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung Galaxy S24+ SM-S926W": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy S24+",
+      "Device_Code_Name": "SM-S926W",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung Galaxy S20 FE 5G SM-G781U": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy S20 FE 5G",
+      "Device_Code_Name": "SM-G781U",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung Galaxy S20 FE 5G SM-G781V": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy S20 FE 5G",
+      "Device_Code_Name": "SM-G781V",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung Galaxy Z Fold7 SM-F966U": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy Z Fold7",
+      "Device_Code_Name": "SM-F966U",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung Galaxy A52s 5G SM-A528B": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy A52s 5G",
+      "Device_Code_Name": "SM-A528B",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung Galaxy S24 SM-S921B": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy S24",
+      "Device_Code_Name": "SM-S921B",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Google Pixel 10 Pro XL": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Pixel 10 Pro XL",
+      "Device_Code_Name": "Pixel 10 Pro XL",
+      "Device_Maker": "Google",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Google"
+    },
+    "standard": true
+  },
+  "Motorola moto g power - 2026": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "moto g power - 2026",
+      "Device_Code_Name": "moto g power - 2026",
+      "Device_Maker": "Motorola",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Motorola"
+    },
+    "standard": true
+  },
+  "Samsung Galaxy S24 FE SM-S721U1": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy S24 FE",
+      "Device_Code_Name": "SM-S721U1",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  }
+}

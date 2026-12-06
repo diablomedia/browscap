@@ -1,0 +1,172 @@
+#!/usr/bin/env php
+<?php
+
+declare(strict_types=1);
+
+// Compare the local compact parser with the legacy file on the same corpus.
+// Usage: php bin/compact-parity BUILD_DIR [PARSER_ROOT] [USER_AGENT_FILE ...] [--baseline=FILE|--write-baseline=FILE]
+
+use Browscap\Helper\IteratorHelper;
+use BrowscapPHP\Browscap;
+use BrowscapPHP\BrowscapUpdater;
+use BrowscapPHP\Formatter\LegacyFormatter;
+use MatthiasMullie\Scrapbook\Adapters\MemoryStore;
+use MatthiasMullie\Scrapbook\Psr16\SimpleCache;
+use Psr\Log\NullLogger;
+
+$builderRoot = dirname(__DIR__);
+$buildDir    = $argv[1] ?? '';
+$parserRoot  = $argv[2] ?? dirname($builderRoot) . '/browscap-php';
+if (! is_file($buildDir . '/full_php_browscap.ini') || ! is_file($buildDir . '/compact_full_php_browscap.ini')) {
+    fwrite(STDERR, "Build directory must contain full_php_browscap.ini and compact_full_php_browscap.ini\n");
+    exit(2);
+}
+
+require $builderRoot . '/vendor/autoload.php';
+spl_autoload_register(static function (string $class) use ($parserRoot): void {
+    if (! str_starts_with($class, 'BrowscapPHP\\')) {
+        return;
+    }
+
+    $file = $parserRoot . '/src/' . str_replace('\\', '/', substr($class, strlen('BrowscapPHP\\'))) . '.php';
+    if (is_file($file)) {
+        require $file;
+    }
+}, true, true);
+
+if (! is_file($parserRoot . '/src/IniParser/CompactIniPatternReducer.php')) {
+    fwrite(STDERR, "Local compact parser was not found at $parserRoot\n");
+    exit(2);
+}
+
+$logger = new NullLogger();
+[$fixtures, $errors] = (new IteratorHelper())->getTestFiles($logger, 'full');
+if ($errors !== []) {
+    fwrite(STDERR, implode("\n", $errors) . "\n");
+    exit(2);
+}
+
+$agents = [];
+foreach ($fixtures as $name => $fixture) {
+    $agents['ua:' . $fixture['ua']] = ['name' => $name, 'ua' => $fixture['ua'], 'properties' => $fixture['properties']];
+}
+
+$paths         = [];
+$expectedCompact = [];
+$baselinePath  = null;
+$writeBaseline = false;
+foreach (array_slice($argv, 3) as $arg) {
+    if (str_starts_with($arg, '--baseline=')) {
+        $baselinePath = substr($arg, strlen('--baseline='));
+    } elseif (str_starts_with($arg, '--write-baseline=')) {
+        $baselinePath  = substr($arg, strlen('--write-baseline='));
+        $writeBaseline = true;
+    } else {
+        $paths[] = $arg;
+    }
+}
+
+foreach ($paths as $path) {
+    $lines = file($path, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES);
+    if ($lines === false) {
+        fwrite(STDERR, "Cannot read $path\n");
+        exit(2);
+    }
+
+    foreach ($lines as $lineNumber => $agent) {
+        $agents['ua:' . $agent] ??= ['name' => basename($path) . ':' . ($lineNumber + 1), 'ua' => $agent, 'properties' => []];
+    }
+
+    $expectationsPath = $path . '.expectations.json';
+    if (is_file($expectationsPath)) {
+        $expectations = json_decode((string) file_get_contents($expectationsPath), true, 512, JSON_THROW_ON_ERROR);
+        foreach ($expectations as $lineNumber => $properties) {
+            $agent = $lines[(int) $lineNumber - 1] ?? null;
+            if ($agent === null || ! is_array($properties)) {
+                fwrite(STDERR, "Invalid corpus expectation at $expectationsPath:$lineNumber\n");
+                exit(2);
+            }
+
+            $expectedCompact['ua:' . $agent] = ['name' => basename($path) . ':' . $lineNumber, 'properties' => $properties];
+        }
+    }
+}
+
+$parse = static function (string $iniFile) use ($agents, $logger): array {
+    $adapter = new SimpleCache(new MemoryStore());
+    (new BrowscapUpdater($adapter, $logger))->convertFile($iniFile);
+    $parser = new Browscap($adapter, $logger);
+    $parser->setFormatter(new LegacyFormatter());
+
+    $results = [];
+    foreach ($agents as $key => $fixture) {
+        $results[$key] = (array) $parser->getBrowser($fixture['ua']);
+    }
+
+    return $results;
+};
+
+$legacy  = $parse($buildDir . '/full_php_browscap.ini');
+$compact = $parse($buildDir . '/compact_full_php_browscap.ini');
+$errors      = [];
+$differences = [];
+$changes     = [];
+$labels      = [];
+$identity = ['Browser', 'Version', 'Platform', 'Platform_Version', 'Device_Name', 'Device_Type'];
+
+foreach ($expectedCompact as $agent => $expectation) {
+    foreach ($expectation['properties'] as $field => $expected) {
+        if (($compact[$agent][$field] ?? null) !== $expected) {
+            $errors[] = $expectation['name'] . ': compact ' . $field . ' expected ' . json_encode($expected)
+                . ', got ' . json_encode($compact[$agent][$field] ?? null);
+        }
+    }
+}
+
+foreach ($agents as $agent => $fixture) {
+    if (str_starts_with($fixture['name'], 'coverage-2026-')) {
+        foreach ($fixture['properties'] as $field => $expected) {
+            if (($compact[$agent][$field] ?? null) !== $expected) {
+                $errors[] = $fixture['name'] . ': compact ' . $field . ' expected ' . json_encode($expected)
+                    . ', got ' . json_encode($compact[$agent][$field] ?? null);
+            }
+        }
+    }
+
+    foreach ($identity as $field) {
+        $before = (string) ($legacy[$agent][$field] ?? '');
+        $after  = (string) ($compact[$agent][$field] ?? '');
+        if ($before === $after) {
+            continue;
+        }
+
+        $differences[$field] = ($differences[$field] ?? 0) + 1;
+        $key = hash('sha256', $fixture['ua']) . ':' . $field;
+        $changes[$key] = [$before, $after];
+        $labels[$key]  = $fixture['name'];
+    }
+}
+
+ksort($changes);
+if ($baselinePath !== null && $writeBaseline) {
+    file_put_contents($baselinePath, json_encode($changes, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES) . "\n");
+} elseif ($baselinePath !== null) {
+    if (! is_file($baselinePath)) {
+        fwrite(STDERR, "Missing parity baseline: $baselinePath\n");
+        exit(2);
+    }
+
+    $baseline = json_decode((string) file_get_contents($baselinePath), true, 512, JSON_THROW_ON_ERROR);
+    foreach ($changes as $key => $value) {
+        if (($baseline[$key] ?? null) !== $value) {
+            $errors[] = $labels[$key] . " ($key): legacy " . json_encode($value[0]) . ', compact ' . json_encode($value[1]);
+        }
+    }
+}
+
+printf("Compared %d agents; differences: %s; new or changed differences: %d\n", count($agents), json_encode($differences), count($errors));
+foreach (array_slice($errors, 0, 100) as $error) {
+    fwrite(STDERR, $error . "\n");
+}
+
+exit($errors === [] ? 0 : 1);

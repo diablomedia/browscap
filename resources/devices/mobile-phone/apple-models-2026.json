@@ -1,0 +1,310 @@
+{
+  "Apple iPhone 11": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "iPhone 11",
+      "Device_Code_Name": "iPhone12,1",
+      "Device_Maker": "Apple Inc",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Apple"
+    },
+    "standard": true
+  },
+  "Apple iPhone 11 Pro": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "iPhone 11 Pro",
+      "Device_Code_Name": "iPhone 11 Pro",
+      "Device_Maker": "Apple Inc",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Apple"
+    },
+    "standard": true
+  },
+  "Apple iPhone 11 Pro Max": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "iPhone 11 Pro Max",
+      "Device_Code_Name": "iPhone 11 Pro Max",
+      "Device_Maker": "Apple Inc",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Apple"
+    },
+    "standard": true
+  },
+  "Apple iPhone 12": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "iPhone 12",
+      "Device_Code_Name": "iPhone13,2",
+      "Device_Maker": "Apple Inc",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Apple"
+    },
+    "standard": true
+  },
+  "Apple iPhone 12 Pro": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "iPhone 12 Pro",
+      "Device_Code_Name": "iPhone 12 Pro",
+      "Device_Maker": "Apple Inc",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Apple"
+    },
+    "standard": true
+  },
+  "Apple iPhone 12 Pro Max": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "iPhone 12 Pro Max",
+      "Device_Code_Name": "iPhone13,4",
+      "Device_Maker": "Apple Inc",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Apple"
+    },
+    "standard": true
+  },
+  "Apple iPhone 13": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "iPhone 13",
+      "Device_Code_Name": "iPhone14,5",
+      "Device_Maker": "Apple Inc",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Apple"
+    },
+    "standard": true
+  },
+  "Apple iPhone 13 Mini": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "iPhone 13 Mini",
+      "Device_Code_Name": "iPhone 13 Mini",
+      "Device_Maker": "Apple Inc",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Apple"
+    },
+    "standard": true
+  },
+  "Apple iPhone 13 Pro": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "iPhone 13 Pro",
+      "Device_Code_Name": "iPhone 13 Pro",
+      "Device_Maker": "Apple Inc",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Apple"
+    },
+    "standard": true
+  },
+  "Apple iPhone 13 Pro Max": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "iPhone 13 Pro Max",
+      "Device_Code_Name": "iPhone14,3",
+      "Device_Maker": "Apple Inc",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Apple"
+    },
+    "standard": true
+  },
+  "Apple iPhone 14": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "iPhone 14",
+      "Device_Code_Name": "iPhone14,7",
+      "Device_Maker": "Apple Inc",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Apple"
+    },
+    "standard": true
+  },
+  "Apple iPhone 14 Plus": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "iPhone 14 Plus",
+      "Device_Code_Name": "iPhone14,8",
+      "Device_Maker": "Apple Inc",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Apple"
+    },
+    "standard": true
+  },
+  "Apple iPhone 14 Pro Max": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "iPhone 14 Pro Max",
+      "Device_Code_Name": "iPhone15,3",
+      "Device_Maker": "Apple Inc",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Apple"
+    },
+    "standard": true
+  },
+  "Apple iPhone 15": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "iPhone 15",
+      "Device_Code_Name": "iPhone15,4",
+      "Device_Maker": "Apple Inc",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Apple"
+    },
+    "standard": true
+  },
+  "Apple iPhone 15 Plus": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "iPhone 15 Plus",
+      "Device_Code_Name": "iPhone15,5",
+      "Device_Maker": "Apple Inc",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Apple"
+    },
+    "standard": true
+  },
+  "Apple iPhone 15 Pro Max": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "iPhone 15 Pro Max",
+      "Device_Code_Name": "iPhone16,2",
+      "Device_Maker": "Apple Inc",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Apple"
+    },
+    "standard": true
+  },
+  "Apple iPhone 16": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "iPhone 16",
+      "Device_Code_Name": "iPhone17,3",
+      "Device_Maker": "Apple Inc",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Apple"
+    },
+    "standard": true
+  },
+  "Apple iPhone 16 Plus": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "iPhone 16 Plus",
+      "Device_Code_Name": "iPhone17,4",
+      "Device_Maker": "Apple Inc",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Apple"
+    },
+    "standard": true
+  },
+  "Apple iPhone 16 Pro": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "iPhone 16 Pro",
+      "Device_Code_Name": "iPhone17,1",
+      "Device_Maker": "Apple Inc",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Apple"
+    },
+    "standard": true
+  },
+  "Apple iPhone 16 Pro Max": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "iPhone 16 Pro Max",
+      "Device_Code_Name": "iPhone17,2",
+      "Device_Maker": "Apple Inc",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Apple"
+    },
+    "standard": true
+  },
+  "Apple iPhone 16e": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "iPhone 16e",
+      "Device_Code_Name": "iPhone17,5",
+      "Device_Maker": "Apple Inc",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Apple"
+    },
+    "standard": true
+  },
+  "Apple iPhone 17": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "iPhone 17",
+      "Device_Code_Name": "iPhone18,3",
+      "Device_Maker": "Apple Inc",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Apple"
+    },
+    "standard": true
+  },
+  "Apple iPhone 17e": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "iPhone 17e",
+      "Device_Code_Name": "iPhone18,5",
+      "Device_Maker": "Apple Inc",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Apple"
+    },
+    "standard": true
+  },
+  "Apple iPhone 17 Pro": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "iPhone 17 Pro",
+      "Device_Code_Name": "iPhone18,1",
+      "Device_Maker": "Apple Inc",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Apple"
+    },
+    "standard": true
+  },
+  "Apple iPhone 17 Pro Max": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "iPhone 17 Pro Max",
+      "Device_Code_Name": "iPhone18,2",
+      "Device_Maker": "Apple Inc",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Apple"
+    },
+    "standard": true
+  },
+  "Apple iPhone SE (3rd generation)": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "iPhone SE (3rd generation)",
+      "Device_Code_Name": "iPhone SE (3rd generation)",
+      "Device_Maker": "Apple Inc",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Apple"
+    },
+    "standard": true
+  },
+  "Apple iPhone XR": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "iPhone XR",
+      "Device_Code_Name": "iPhone11,8",
+      "Device_Maker": "Apple Inc",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Apple"
+    },
+    "standard": true
+  },
+  "Apple iPhone XS Max": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "iPhone XS Max",
+      "Device_Code_Name": "iPhone XS Max",
+      "Device_Maker": "Apple Inc",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Apple"
+    },
+    "standard": true
+  }
+}

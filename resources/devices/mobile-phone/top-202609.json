@@ -1,0 +1,90 @@
+{
+  "Xiaomi Redmi Note 13 Pro 5G": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Redmi Note 13 Pro 5G",
+      "Device_Code_Name": "2312DRA50G",
+      "Device_Maker": "Xiaomi",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Xiaomi"
+    },
+    "standard": true
+  },
+  "Samsung SM-A376U": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy A37 5G",
+      "Device_Code_Name": "SM-A376U",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung Galaxy A03s SM-S135DL": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy A03s",
+      "Device_Code_Name": "SM-S135DL",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Samsung Galaxy A15 5G SM-A156U1": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy A15 5G",
+      "Device_Code_Name": "SM-A156U1",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  },
+  "Google Pixel 9": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Pixel 9",
+      "Device_Code_Name": "Pixel 9",
+      "Device_Maker": "Google",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Google"
+    },
+    "standard": true
+  },
+  "Motorola edge 2025": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "edge 2025",
+      "Device_Code_Name": "motorola edge 2025",
+      "Device_Maker": "Motorola",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Motorola"
+    },
+    "standard": true
+  },
+  "Motorola moto g stylus - 2025": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "moto g stylus - 2025",
+      "Device_Code_Name": "moto g stylus - 2025",
+      "Device_Maker": "Motorola",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Motorola"
+    },
+    "standard": true
+  },
+  "Samsung Galaxy S21 Ultra 5G SM-G998U": {
+    "type": "mobile-phone",
+    "properties": {
+      "Device_Name": "Galaxy S21 Ultra 5G",
+      "Device_Code_Name": "SM-G998U",
+      "Device_Maker": "Samsung",
+      "Device_Pointing_Method": "touchscreen",
+      "Device_Brand_Name": "Samsung"
+    },
+    "standard": true
+  }
+}

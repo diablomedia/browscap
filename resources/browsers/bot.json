@@ -17170,5 +17170,41 @@
     },
     "lite": false,
     "standard": true
+  },
+  "google-cloudvertexbot": {
+    "type": "bot",
+    "properties": {"Browser": "Google-CloudVertexBot", "Browser_Maker": "Google Inc"},
+    "lite": false,
+    "standard": true
+  },
+  "serankingbacklinksbot": {
+    "type": "bot",
+    "properties": {"Browser": "SERankingBacklinksBot", "Browser_Maker": "SE Ranking"},
+    "lite": false,
+    "standard": true
+  },
+  "exasearchbot": {
+    "type": "bot",
+    "properties": {"Browser": "ExaSearchBot", "Browser_Maker": "Exa"},
+    "lite": false,
+    "standard": true
+  },
+  "impact-com-agent": {
+    "type": "bot",
+    "properties": {"Browser": "Impact.com Agent", "Browser_Maker": "impact.com"},
+    "lite": false,
+    "standard": true
+  },
+  "reflectionbot": {
+    "type": "bot",
+    "properties": {"Browser": "Reflectionbot", "Browser_Maker": "Reflection AI"},
+    "lite": false,
+    "standard": true
+  },
+  "keenablebot": {
+    "type": "bot",
+    "properties": {"Browser": "KeenableBot", "Browser_Maker": "Keenable"},
+    "lite": false,
+    "standard": true
   }
 }

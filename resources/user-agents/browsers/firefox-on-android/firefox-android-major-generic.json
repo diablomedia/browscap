@@ -1,0 +1,31 @@
+{
+  "division": "Firefox Generic for Android major #PLATFORMVER#",
+  "platformVersionSet": "AndroidMajor",
+  "sortIndex": 3173,
+  "lite": true,
+  "standard": true,
+  "userAgents": [
+    {
+      "userAgent": "Firefox Generic for Android major #PLATFORMVER#",
+      "browser": "firefox",
+      "platform": "Android",
+      "engine": "Gecko",
+      "device": "general Mobile Phone (Touch)",
+      "properties": {
+        "Parent": "DefaultProperties",
+        "Comment": "Firefox Generic"
+      },
+      "children": [
+        {
+          "match": "Mozilla/5.0 (#PLATFORM#) Gecko* Firefox/*",
+          "platforms": ["AndroidMobile_Major"]
+        },
+        {
+          "match": "Mozilla/5.0 (#PLATFORM#) Gecko* Firefox/*",
+          "device": "general Tablet",
+          "platforms": ["AndroidTablet_Major"]
+        }
+      ]
+    }
+  ]
+}

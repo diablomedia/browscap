@@ -32,7 +32,7 @@ interface FilterInterface
     /**
      * checks if a section should be in the output
      *
-     * @param bool[] $section
+     * @param array<string, bool|int|string> $section
      *
      * @throws void
      */

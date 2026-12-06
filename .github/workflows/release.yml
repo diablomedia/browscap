@@ -1,0 +1,155 @@
+name: "Publish INI release"
+
+on:
+  push:
+    tags:
+      - "data-*"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Existing data tag to build (for example, data-6001008.1)"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-ini-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    name: "Build and publish INI files"
+    if: github.repository == 'diablomedia/browscap'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    defaults:
+      run:
+        shell: bash
+    env:
+      RELEASE_TAG: ${{ github.event_name == 'workflow_dispatch' && inputs.tag || github.ref_name }}
+
+    steps:
+      - name: "Validate data tag format"
+        run: |
+          if [[ ! "$RELEASE_TAG" =~ ^data-([1-9][0-9]{0,7})\.([1-9][0-9]{0,3})$ ]]; then
+            echo "Expected data-<upstream>.<revision>, with upstream 1-99999999 and revision 1-9999."
+            exit 1
+          fi
+          echo "BUILD_DIR=$RUNNER_TEMP/browscap-release-build" >> "$GITHUB_ENV"
+          echo "ASSET_DIR=$RUNNER_TEMP/browscap-release-assets" >> "$GITHUB_ENV"
+
+      - name: "Checkout tagged source"
+        uses: actions/checkout@v7
+        with:
+          ref: refs/tags/${{ env.RELEASE_TAG }}
+          persist-credentials: false
+
+      - name: "Validate and resolve data version"
+        id: version
+        run: |
+          jq -e '
+            type == "object"
+            and (.upstream | type == "number" and . == floor and . >= 1 and . <= 99999999)
+            and (.revision | type == "number" and . == floor and . >= 1 and . <= 9999)
+          ' data-version.json > /dev/null
+          upstream=$(jq -r .upstream data-version.json)
+          revision=$(jq -r .revision data-version.json)
+          if [[ "$RELEASE_TAG" != "data-$upstream.$revision" ]]; then
+            echo "Release tag does not match data-version.json (expected data-$upstream.$revision)."
+            exit 1
+          fi
+          # Reserve four digits for fork revisions; the parser requires an integer.
+          version=$((upstream * 10000 + revision))
+          echo "value=$version" >> "$GITHUB_OUTPUT"
+          echo "upstream=$upstream" >> "$GITHUB_OUTPUT"
+          echo "revision=$revision" >> "$GITHUB_OUTPUT"
+          echo "readable=$upstream.$revision" >> "$GITHUB_OUTPUT"
+
+      - name: "Install PHP"
+        uses: shivammathur/setup-php@2.37.2
+        with:
+          php-version: "8.3"
+          extensions: "json, zip, mbstring, intl"
+          coverage: "none"
+          tools: "composer:v2"
+
+      - name: "Install locked dependencies"
+        run: composer install --no-interaction --prefer-dist --no-progress
+
+      - name: "Validate Composer metadata"
+        run: composer validate --strict
+
+      - name: "Run unit tests"
+        run: vendor/bin/phpunit --do-not-cache-result
+
+      - name: "Build legacy and compact files"
+        env:
+          DATA_VERSION: ${{ steps.version.outputs.value }}
+        run: |
+          mkdir -p "$BUILD_DIR" "$ASSET_DIR"
+          # Use the tagged commit's date so reruns retain the same generation date.
+          generation_date=$(git show -s --format=%cI HEAD)
+          php -d memory_limit=2G bin/browscap build "$DATA_VERSION" \
+            --no-zip --generation-date="$generation_date" --output="$BUILD_DIR"
+
+      - name: "Prepare release assets"
+        env:
+          DATA_VERSION: ${{ steps.version.outputs.value }}
+          UPSTREAM_VERSION: ${{ steps.version.outputs.upstream }}
+          FORK_REVISION: ${{ steps.version.outputs.revision }}
+          RELEASE_VERSION: ${{ steps.version.outputs.readable }}
+        run: |
+          files=(
+            php_browscap.ini full_php_browscap.ini lite_php_browscap.ini
+            compact_php_browscap.ini compact_full_php_browscap.ini compact_lite_php_browscap.ini
+          )
+          for file in "${files[@]}"; do
+            test -s "$BUILD_DIR/$file"
+            grep -Fxq "Version=$DATA_VERSION" "$BUILD_DIR/$file"
+            cp "$BUILD_DIR/$file" "$ASSET_DIR/$file"
+          done
+          jq -n \
+            --arg tag "$RELEASE_TAG" \
+            --arg version "$DATA_VERSION" \
+            --arg release_version "$RELEASE_VERSION" \
+            --argjson upstream_version "$UPSTREAM_VERSION" \
+            --argjson fork_revision "$FORK_REVISION" \
+            --arg commit "$(git rev-parse HEAD)" \
+            --arg generated_at "$(git show -s --format=%cI HEAD)" \
+            --arg repository "$GITHUB_REPOSITORY" \
+            '{tag: $tag, version: $version, release_version: $release_version, upstream_version: $upstream_version, fork_revision: $fork_revision, commit: $commit, generated_at: $generated_at, repository: $repository}' \
+            > "$ASSET_DIR/manifest.json"
+          printf '%s\n' "$DATA_VERSION" > "$ASSET_DIR/version-number"
+          php -r '$date = new DateTimeImmutable($argv[1]); echo $date->setTimezone(new DateTimeZone("UTC"))->format(DATE_RFC2822), PHP_EOL;' \
+            "$(git show -s --format=%cI HEAD)" > "$ASSET_DIR/version"
+          cd "$ASSET_DIR"
+          sha256sum -- "${files[@]}" manifest.json version-number version > SHA256SUMS
+          sha256sum --check SHA256SUMS
+
+      - name: "Create or resume draft release"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          if gh release view "$RELEASE_TAG" --json isDraft --jq .isDraft > "$RUNNER_TEMP/release-is-draft"; then
+            if [[ "$(cat "$RUNNER_TEMP/release-is-draft")" != "true" ]]; then
+              echo "Release already published; use a new data tag rather than replacing its assets."
+              exit 1
+            fi
+          else
+            gh release create "$RELEASE_TAG" --verify-tag --draft \
+              --title "Browscap data $RELEASE_TAG" \
+              --notes "Legacy and compact PHP INI files built from $(git rev-parse HEAD). See manifest.json and SHA256SUMS for build details and checksums."
+          fi
+
+      - name: "Upload files and publish as Latest"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh release upload "$RELEASE_TAG" "$ASSET_DIR"/* --clobber
+          gh release edit "$RELEASE_TAG" --draft=false --latest

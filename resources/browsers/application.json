@@ -386,6 +386,15 @@
     "lite": false,
     "standard": true
   },
+  "delfi app": {
+    "type": "application",
+    "properties": {
+      "Browser": "Delfi App",
+      "Browser_Maker": "AS Delfi"
+    },
+    "lite": false,
+    "standard": true
+  },
   "douban app": {
     "type": "application",
     "properties": {
@@ -1715,6 +1724,12 @@
       "Browser": "Microsoft News",
       "Browser_Maker": "Microsoft Corporation"
     },
+    "lite": false,
+    "standard": true
+  },
+  "chatgpt-user": {
+    "type": "application",
+    "properties": {"Browser": "ChatGPT-User", "Browser_Maker": "OpenAI"},
     "lite": false,
     "standard": true
   }

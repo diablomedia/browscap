@@ -1,0 +1,107 @@
+{
+  "19": {
+    "Browser": "DuckDuckGo Browser",
+    "Version": "26.3",
+    "Platform": "iOS"
+  },
+  "219": {
+    "Browser": "Brave",
+    "Version": "0.0",
+    "Platform": "iOS"
+  },
+  "220": {
+    "Device_Name": "Nexus 5X",
+    "Device_Brand_Name": "Google",
+    "Platform_Version": "6.0"
+  },
+  "247": {
+    "Device_Name": "Moto G4",
+    "Device_Brand_Name": "Motorola"
+  },
+  "317": {
+    "Browser": "Opera Mobile",
+    "Version": "97.0"
+  },
+  "346": {
+    "Browser": "Opera Touch",
+    "Version": "6.4"
+  },
+  "369": {
+    "Browser": "Opera GX",
+    "Version": "3.2"
+  },
+  "391": {
+    "Browser": "TikTok",
+    "Version": "42.4"
+  },
+  "403": {
+    "Browser": "Facebook App",
+    "Version": "0.0"
+  },
+  "504": {
+    "Platform": "KaiOS",
+    "Platform_Version": "3.1",
+    "Device_Name": "Flip 3",
+    "Device_Brand_Name": "TCL"
+  },
+  "658": {
+    "Device_Name": "Flex",
+    "Device_Brand_Name": "BLU"
+  },
+  "690": {
+    "Browser": "TikTok",
+    "Version": "45.0"
+  },
+  "762": {
+    "Browser": "Facebook App",
+    "Device_Name": "View 5",
+    "Device_Brand_Name": "BLU"
+  },
+  "794": {
+    "Browser": "Opera Touch",
+    "Version": "6.3",
+    "Platform": "Android"
+  },
+  "891": {
+    "Device_Name": "REVVL 7 5G",
+    "Device_Brand_Name": "T-Mobile"
+  },
+  "893": {
+    "Device_Name": "Galaxy A16 5G",
+    "Device_Brand_Name": "Samsung"
+  },
+  "916": {
+    "Device_Name": "iPhone 16 Plus",
+    "Device_Brand_Name": "Apple"
+  },
+  "917": {
+    "Device_Name": "iPhone 14 Pro Max",
+    "Device_Brand_Name": "Apple"
+  },
+  "921": {
+    "Browser": "HeyTapBrowser",
+    "Version": "45.14",
+    "Device_Name": "Nord N30 5G"
+  },
+  "922": {
+    "Device_Name": "Galaxy Tab A9+",
+    "Device_Type": "Tablet",
+    "Device_Brand_Name": "Samsung"
+  },
+  "932": {
+    "Platform": "KaiOS",
+    "Device_Name": "Cingular Flex 2",
+    "Device_Brand_Name": "AT&T"
+  },
+  "960": {
+    "Browser": "Default Browser"
+  },
+  "974": {
+    "Device_Name": "Edge 70 Fusion",
+    "Device_Brand_Name": "Motorola"
+  },
+  "978": {
+    "Device_Name": "Galaxy A03s",
+    "Device_Brand_Name": "Samsung"
+  }
+}
