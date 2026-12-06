@@ -132,12 +132,7 @@ correct. Run:
 ```sh
 php bin/browscap build 9001 --no-zip --output=/tmp/browscap-parity
 php -d memory_limit=2G bin/compact-parity /tmp/browscap-parity ../browscap-php \
-  tests/corpus/top-1000-201708.txt tests/corpus/top-1000-202604.txt \
-  tests/corpus/top-1000-202605.txt \
-  tests/corpus/top-1000-202606.txt \
-  tests/corpus/top-1000-202607.txt tests/corpus/top-1000-202608.txt \
-  tests/corpus/top-1000-202609.txt tests/corpus/top-1000-202610.txt \
-  tests/corpus/top-1000-202611.txt \
+  tests/corpus/top-1000-*.txt \
   --baseline=tests/compact-parity-baseline.json
 ```
 
