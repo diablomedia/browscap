@@ -204,7 +204,9 @@ supports GitHub's immutable releases setting.
 
 To retry a failed run, rerun it in Actions or choose **Run workflow** and enter
 the existing data tag. A draft can be resumed; published assets are never
-replaced. Every successful publication is marked Latest, including a manual run
+replaced. A published release with no assets can also be completed if GitHub
+has not made it immutable. Every successful publication is marked Latest,
+including a manual run
 for an older tag, so use increasing data versions for normal releases.
 
 The workflow uses GitHub's built-in token with `contents: write`; no custom
