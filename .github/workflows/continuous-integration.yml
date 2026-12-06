@@ -41,7 +41,7 @@ jobs:
       - name: "Install dependencies"
         uses: "ramsey/composer-install@v4"
         with:
-          composer-options: "${{ env.COMPOSER_OPTIONS }} --prefer-stable"
+          composer-options: "${{ env.COMPOSER_OPTIONS }}"
 
       - name: "Build both formats"
         run: |

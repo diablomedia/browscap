@@ -101,6 +101,42 @@
         ]
       }
     },
+    "versionSet": {
+      "type": "string"
+    },
+    "versionsMin": {
+      "type": "integer"
+    },
+    "versionsMax": {
+      "type": "integer"
+    },
+    "platformVersions": {
+      "type": "array",
+      "items": {
+        "anyOf": [
+          {"type": "string"},
+          {"type": "integer"}
+        ]
+      }
+    },
+    "platformVersionSet": {
+      "type": "string"
+    },
+    "platformVersionsMin": {
+      "type": "integer"
+    },
+    "platformVersionsMax": {
+      "type": "integer"
+    },
+    "deviceVersions": {
+      "type": "array",
+      "items": {
+        "anyOf": [
+          {"type": "string"},
+          {"type": "integer"}
+        ]
+      }
+    },
     "sortIndex": {
       "type": "integer"
     },
