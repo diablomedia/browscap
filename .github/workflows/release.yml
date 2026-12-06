@@ -136,10 +136,15 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         run: |
-          if release_json=$(gh api "repos/$GH_REPO/releases/tags/$RELEASE_TAG" 2>/dev/null); then
-            if [[ "$(jq -r .draft <<< "$release_json")" != "true" ]]; then
-              if ! jq -e '(.immutable == false) and ((.assets | length) == 0)' <<< "$release_json" > /dev/null; then
-                echo "Published release already has assets or is immutable; use a new data tag."
+          if release_json=$(gh release view "$RELEASE_TAG" --json isDraft,assets,databaseId 2>/dev/null); then
+            if [[ "$(jq -r .isDraft <<< "$release_json")" != "true" ]]; then
+              if [[ "$(jq '.assets | length' <<< "$release_json")" != "0" ]]; then
+                echo "Published release already has assets; use a new data tag."
+                exit 1
+              fi
+              release_id=$(jq -er .databaseId <<< "$release_json")
+              if [[ "$(gh api "repos/$GH_REPO/releases/$release_id" --jq .immutable)" != "false" ]]; then
+                echo "Published release is immutable; use a new data tag."
                 exit 1
               fi
               echo "Published release has no assets; uploading its initial files."
