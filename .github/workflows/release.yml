@@ -131,15 +131,23 @@ jobs:
           sha256sum -- "${files[@]}" manifest.json version-number version > SHA256SUMS
           sha256sum --check SHA256SUMS
 
-      - name: "Create or resume draft release"
+      - name: "Create or resume release"
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         run: |
-          if gh release view "$RELEASE_TAG" --json isDraft --jq .isDraft > "$RUNNER_TEMP/release-is-draft"; then
-            if [[ "$(cat "$RUNNER_TEMP/release-is-draft")" != "true" ]]; then
-              echo "Release already published; use a new data tag rather than replacing its assets."
-              exit 1
+          if release_json=$(gh release view "$RELEASE_TAG" --json isDraft,assets,databaseId 2>/dev/null); then
+            if [[ "$(jq -r .isDraft <<< "$release_json")" != "true" ]]; then
+              if [[ "$(jq '.assets | length' <<< "$release_json")" != "0" ]]; then
+                echo "Published release already has assets; use a new data tag."
+                exit 1
+              fi
+              release_id=$(jq -er .databaseId <<< "$release_json")
+              if [[ "$(gh api "repos/$GH_REPO/releases/$release_id" --jq .immutable)" != "false" ]]; then
+                echo "Published release is immutable; use a new data tag."
+                exit 1
+              fi
+              echo "Published release has no assets; uploading its initial files."
             fi
           else
             gh release create "$RELEASE_TAG" --verify-tag --draft \
